@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/embed.js"></script>
 <!-- Google tag (gtag.js) - deferred until interaction or idle, for performance -->
 <script>
 (function () {
   var loaded = false;
   function loadGA() {
-    if (loaded) return;
+    if (loaded || document.documentElement.classList.contains('embed-mode')) return;
     loaded = true;
     var s = document.createElement('script');
     s.async = true;
@@ -334,6 +335,7 @@
 
 <link rel="preload" as="font" type="font/woff2" href="/fonts/nunito-latin.woff2" crossorigin>
 
+<link rel="stylesheet" href="/embed.css">
 </head>
 <body>
 <div class="page">
@@ -372,7 +374,7 @@ Track naps, calculate wake windows, and discover your baby's next sleep sweet sp
 </section>
 
 
-<section class="sleep-app">
+<section class="sleep-app" aria-label="Baby sleep schedule generator" data-embed-root>
 
 
 <div class="sleep-main-card">
@@ -687,6 +689,33 @@ Typical bedtime for this age — estimated from usual naps and wake windows, not
 
 </section>
 
+<section class="embed-offer" aria-labelledby="momyouneedthis-sleep-schedule-embed-title">
+<details>
+<summary><h2 id="momyouneedthis-sleep-schedule-embed-title">Embed this free tool</h2></summary>
+<div class="embed-offer-panel">
+<p>Teachers, bloggers and family websites can add this tool to a page for free. Paste the code where you want it to appear; it adjusts to the available width and includes a small visible credit link. The embedded version does not save the schedule or load analytics.</p>
+<div class="embed-code-wrap">
+<label for="momyouneedthis-sleep-schedule-code">Embed code</label>
+<textarea class="embed-code" id="momyouneedthis-sleep-schedule-code" readonly spellcheck="false">&lt;div style=&quot;max-width:1000px;margin:0 auto&quot;&gt;
+  &lt;iframe id=&quot;momyouneedthis-sleep-schedule&quot; src=&quot;https://momyouneedthis.com/sleep-schedule-generator?embed=1&quot; title=&quot;Free baby sleep schedule generator&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; style=&quot;display:block;width:100%;height:1150px;border:0&quot;&gt;&lt;/iframe&gt;
+  &lt;p style=&quot;margin:8px 0 0;text-align:center;font:600 14px/1.5 system-ui,sans-serif&quot;&gt;Free baby sleep tool by &lt;a href=&quot;https://momyouneedthis.com/sleep-schedule-generator&quot;&gt;MomYouNeedThis&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;script&gt;
+(() =&gt; {
+  const frame = document.getElementById(&quot;momyouneedthis-sleep-schedule&quot;);
+  window.addEventListener(&quot;message&quot;, (event) =&gt; {
+    if (event.origin !== &quot;https://momyouneedthis.com&quot; || event.source !== frame.contentWindow || event.data?.type !== &quot;momyouneedthis-embed-height&quot;) return;
+    const height = Number(event.data.height);
+    if (Number.isFinite(height)) frame.style.height = Math.min(2600, Math.max(480, Math.ceil(height))) + &quot;px&quot;;
+  });
+})();
+&lt;/script&gt;</textarea>
+<button class="embed-copy-button" type="button" data-copy-target="momyouneedthis-sleep-schedule-code" data-status-target="momyouneedthis-sleep-schedule-copy-status">Copy embed code</button>
+<p class="embed-copy-status" id="momyouneedthis-sleep-schedule-copy-status" role="status" aria-live="polite"></p>
+</div>
+</div>
+</details>
+</section>
 
 <section class="flow-section">
 

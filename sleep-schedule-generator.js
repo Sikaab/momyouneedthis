@@ -111,6 +111,9 @@ document.getElementById("addNap");
 const saveButton =
 document.getElementById("saveDay");
 
+const isEmbedMode =
+document.documentElement.classList.contains("embed-mode");
+
 
 const timeline =
 document.getElementById("sleepTimeline");
@@ -863,6 +866,7 @@ saveButton.addEventListener(
 "click",
 ()=>{
 
+if(isEmbedMode) return;
 
 localStorage.setItem(
 
@@ -955,7 +959,7 @@ window.addEventListener(
 ()=>{
 
 
-let saved =
+let saved = isEmbedMode ? null :
 localStorage.getItem(
 "momSleepTracker"
 );
