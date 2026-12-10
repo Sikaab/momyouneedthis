@@ -2,12 +2,13 @@
 <html lang="en">
 
 <head>
+<script src="/embed.js"></script>
 <!-- Google tag (gtag.js) - deferred until interaction or idle, for performance -->
 <script>
 (function () {
   var loaded = false;
   function loadGA() {
-    if (loaded) return;
+    if (loaded || document.documentElement.classList.contains('embed-mode')) return;
     loaded = true;
     var s = document.createElement('script');
     s.async = true;
@@ -394,6 +395,7 @@ html,body{margin:0!important;padding:0!important;background:#ffffff!important}
   "dateModified": "2026-10-28"
 }
 </script>
+<link rel="stylesheet" href="/embed.css">
 </head>
 
 <body>
@@ -431,7 +433,7 @@ html,body{margin:0!important;padding:0!important;background:#ffffff!important}
 </ul>
 </section>
 
-<section class="tool-section" aria-label="Photo to coloring page converter">
+<section class="tool-section" aria-label="Photo to coloring page converter" data-embed-root>
 <h2>🎨 Make Your Coloring Page</h2>
 <p class="tool-lead">Choose a photo and watch it become a coloring page below. Two sliders adjust the lines — stronger lines for little kids, more detail for older ones. Nothing is uploaded: your photo stays on your device.</p>
 <div class="tool-grid">
@@ -480,7 +482,35 @@ html,body{margin:0!important;padding:0!important;background:#ffffff!important}
 </div>
 </div>
 <noscript><p class="tool-hint">This maker needs JavaScript turned on to convert your photo.</p></noscript>
-</section><section class="seo-section">
+</section>
+<section class="embed-offer" aria-labelledby="momyouneedthis-photo-coloring-embed-title">
+<details>
+<summary><h2 id="momyouneedthis-photo-coloring-embed-title">Embed this free tool</h2></summary>
+<div class="embed-offer-panel">
+<p>Teachers, bloggers and family websites can add this tool to a page for free. Paste the code where you want it to appear; it adjusts to the available width and includes a small visible credit link. Photos are processed in the visitor's browser and are not uploaded.</p>
+<div class="embed-code-wrap">
+<label for="momyouneedthis-photo-coloring-code">Embed code</label>
+<textarea class="embed-code" id="momyouneedthis-photo-coloring-code" readonly spellcheck="false">&lt;div style=&quot;max-width:1000px;margin:0 auto&quot;&gt;
+  &lt;iframe id=&quot;momyouneedthis-photo-coloring&quot; src=&quot;https://momyouneedthis.com/turn-a-photo-into-a-coloring-page?embed=1&quot; title=&quot;Free photo to coloring page maker&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; style=&quot;display:block;width:100%;height:1250px;border:0&quot;&gt;&lt;/iframe&gt;
+  &lt;p style=&quot;margin:8px 0 0;text-align:center;font:600 14px/1.5 system-ui,sans-serif&quot;&gt;Free photo coloring tool by &lt;a href=&quot;https://momyouneedthis.com/turn-a-photo-into-a-coloring-page&quot;&gt;MomYouNeedThis&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;script&gt;
+(() =&gt; {
+  const frame = document.getElementById(&quot;momyouneedthis-photo-coloring&quot;);
+  window.addEventListener(&quot;message&quot;, (event) =&gt; {
+    if (event.origin !== &quot;https://momyouneedthis.com&quot; || event.source !== frame.contentWindow || event.data?.type !== &quot;momyouneedthis-embed-height&quot;) return;
+    const height = Number(event.data.height);
+    if (Number.isFinite(height)) frame.style.height = Math.min(2600, Math.max(480, Math.ceil(height))) + &quot;px&quot;;
+  });
+})();
+&lt;/script&gt;</textarea>
+<button class="embed-copy-button" type="button" data-copy-target="momyouneedthis-photo-coloring-code" data-status-target="momyouneedthis-photo-coloring-copy-status">Copy embed code</button>
+<p class="embed-copy-status" id="momyouneedthis-photo-coloring-copy-status" role="status" aria-live="polite"></p>
+</div>
+</div>
+</details>
+</section>
+<section class="seo-section">
 <span class="section-kicker">How to use</span>
 <h2>🖨️ How to Make a Coloring Page From a Photo</h2>
 <p class="seo-lead">Four steps, about a minute start to finish. However you found this page — turn a photo into a coloring page, make it a coloring page, photo to coloring page converter — this is the whole process:</p>

@@ -1,0 +1,193 @@
+.embed-offer {
+  max-width: 900px;
+  margin: 42px auto 0;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  background: #fff6ec;
+  border: 1px solid #f3d9e0;
+  border-radius: 24px;
+  color: #2d1b2e;
+  font-family: 'Nunito', 'Nunito Fallback', system-ui, sans-serif;
+  text-align: left;
+}
+
+.embed-offer h2 {
+  margin: 0;
+  color: #332b2b;
+  font-size: clamp(24px, 3.4vw, 32px);
+  line-height: 1.15;
+  font-weight: 900;
+}
+
+.embed-offer p {
+  max-width: 720px;
+  margin: 0 0 18px;
+  color: #5f5758;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.embed-offer summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 44px;
+  padding: 22px 28px;
+  box-sizing: border-box;
+  cursor: pointer;
+  list-style: none;
+}
+
+.embed-offer summary::-webkit-details-marker {
+  display: none;
+}
+
+.embed-offer summary::after {
+  content: "+";
+  flex: 0 0 auto;
+  color: #a83d63;
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 900;
+}
+
+.embed-offer details[open] > summary::after {
+  content: "−";
+}
+
+.embed-offer summary:hover {
+  background: #ffefe0;
+}
+
+.embed-offer-panel {
+  padding: 4px 28px 28px;
+}
+
+.embed-offer summary:focus-visible {
+  outline: 3px solid #e89aaa;
+  outline-offset: -3px;
+}
+
+.embed-copy-button:focus-visible,
+.embed-code:focus-visible {
+  outline: 3px solid #e89aaa;
+  outline-offset: 3px;
+}
+
+.embed-code-wrap {
+  margin-top: 20px;
+}
+
+.embed-code-wrap label {
+  display: block;
+  margin-bottom: 8px;
+  color: #332b2b;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.embed-code {
+  display: block;
+  width: 100%;
+  min-height: 220px;
+  box-sizing: border-box;
+  padding: 16px;
+  resize: vertical;
+  border: 2px solid #f1d9df;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #2d1b2e;
+  font: 13px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.embed-copy-button {
+  margin-top: 14px;
+  padding: 13px 24px;
+  border: 0;
+  border-radius: 999px;
+  background: #c94f78;
+  color: #ffffff;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.embed-copy-button:hover {
+  background: #b03a5e;
+}
+
+.embed-copy-status {
+  min-height: 1.5em;
+  margin: 10px 0 0 !important;
+  font-size: 14px !important;
+  font-weight: 800;
+}
+
+.embed-mode body {
+  display: block;
+  width: 100%;
+  margin: 0;
+  background: #fffaf8;
+  overflow-x: hidden;
+}
+
+.embed-mode .page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 18px 14px 22px;
+  box-sizing: border-box;
+}
+
+.embed-mode main > :not([data-embed-root]),
+.embed-mode footer,
+.embed-mode #saveDay {
+  display: none !important;
+}
+
+.embed-mode [data-embed-root] {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.embed-mode .tool-section {
+  padding: 0;
+}
+
+.embed-mode .sleep-app {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .embed-offer {
+    margin-top: 34px;
+    border-radius: 20px;
+  }
+
+  .embed-offer summary {
+    padding: 20px 18px;
+  }
+
+  .embed-offer-panel {
+    padding: 2px 18px 24px;
+  }
+
+  .embed-copy-button {
+    width: 100%;
+  }
+
+  .embed-mode .page {
+    padding: 12px 8px 18px;
+  }
+}
+
+@media print {
+  .embed-offer {
+    display: none !important;
+  }
+}
