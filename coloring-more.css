@@ -3,3 +3,27 @@
 .print-btn{background:#fff!important;color:#c33761!important;border:2px solid #e89aaa!important;margin-left:10px}
 .print-btn:hover{background:#fdf3f5!important;transform:translateY(-3px)}
 @media(max-width:600px){.print-btn{margin-left:0;margin-top:10px}}
+/* Sheet sections, age table and Print All block for multi-sheet coloring pages.
+   Intended to be appended to the shared /coloring-more.css at ship time. */
+.resource-page .intro-note{max-width:650px;margin:0 auto 20px;color:#5f5758;font-size:17px;line-height:1.7;text-align:center}
+.featured-resources>p{max-width:720px;margin:0 auto 18px;color:#5f5758;font-size:17px;line-height:1.75;text-align:center}
+.featured-resources>p a{color:#B14C6E;font-weight:700;text-underline-offset:3px}
+/* style.min.css styles .generator-bottom-cta h3 as an FAQ card; sheet titles are not FAQs */
+.sheet-cta h3{max-width:none;margin:0 0 15px;padding:0;background:none;border:0;border-radius:0;font-size:26px;font-weight:900;line-height:1.25;text-align:center;color:#332b2b}
+.sheet-cta h3+p{max-width:650px;margin:0 auto 25px;padding:0;background:none;border:0;border-radius:0;color:inherit;font-size:18px;line-height:1.6;text-align:center}
+.generator-bottom-cta p a{color:#B14C6E;font-weight:700;text-underline-offset:3px}
+.print-all-actions{text-align:center;margin:25px 0 10px}
+.print-all-actions .free-note{font-size:14px;font-weight:700;color:#6d6d6d;margin-top:15px;line-height:1.3}
+.seo-section>p{max-width:720px;margin:0 auto 18px;color:#5f5758;font-size:16px;line-height:1.75}
+.seo-table{width:100%;border-collapse:collapse;margin:22px 0;font-size:15px;line-height:1.55;color:#5f5758}
+.seo-table th,.seo-table td{padding:12px 14px;border:1px solid #f0dfe3;text-align:left;vertical-align:top;overflow-wrap:break-word}
+.seo-table thead th{background:#FFF0F3;color:#2D1B2E;font-weight:900}
+.seo-table tbody th{color:#332b2b;font-weight:800}
+.seo-table tbody tr:nth-child(even){background:#fffaf8}
+.flow-section ul{list-style:none;max-width:720px;margin:0 auto;text-align:left;color:#5f5758;font-size:17px;line-height:1.7}
+@media(max-width:750px){
+  .sheet-cta h3{font-size:23px}
+  .featured-resources>p,.flow-section ul{font-size:16px}
+  .seo-table{font-size:12px}
+  .seo-table th,.seo-table td{padding:9px 8px}
+}
