@@ -18,8 +18,10 @@
   .printable-content { gap: 12px; }
   .match-board { background:#fff; border:2.5px solid #f8bbd0; border-radius:22px; padding:20px 26px; display:flex; flex-direction:column; gap:6px; }
   .match-row { display:flex; align-items:center; justify-content:space-between; padding:7px 0; }
-  .match-row + .match-row { border-top:2px dashed #f3d9e2; }
-  .match-bridge { flex:1; margin:0 18px; border-bottom:4px dotted #d7b9c6; height:1px; align-self:center; }
+  .match-bridge { flex:1; margin:0 18px; position:relative; height:18px; align-self:center; }
+  .match-bridge::before, .match-bridge::after { content:''; position:absolute; top:50%; transform:translateY(-50%); width:14px; height:14px; background:#d05a82; border:2px solid #4a2c3a; border-radius:50%; }
+  .match-bridge::before { left:0; }
+  .match-bridge::after { right:0; }
   .match-chip { min-width:150px; background:#fffdf9; border:2.5px solid #f3d9e2; border-radius:18px; padding:10px 10px; font-size:21px; font-weight:900; color:#6d3b52; text-align:center; }
   .col-labels { display:flex; justify-content:space-between; padding:0 30px; font-size:14px; font-weight:900; color:#ad1457; letter-spacing:2px; text-transform:uppercase; }
   .key-line { text-align:center; font-size:13px; font-weight:700; color:#a07a8c; }
@@ -29,6 +31,12 @@
   .dice-box { background:#fff; border:3px dashed #f48fb1; border-radius:20px; padding:12px; text-align:center; }
   .dice-num { font-size:34px; }
 
+@media print {
+  .printable-header { padding: 18px 40px 12px; }
+  .printable-content { padding: 16px 40px 10px; gap: 11px; }
+  .printable-footer { padding: 8px 40px 10px; }
+  .match-board { padding: 13px 22px; gap: 2px; }
+}
 </style>
 </head>
 <body>
@@ -46,12 +54,12 @@
     </div>
     <div class="col-labels"><span>⬇ My day</span><span>Time ⬇</span></div>
     <div class="match-board">
-<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🌅</span><span class="act-name">Wake up</span></div><div class="match-bridge"></div><div class="match-chip">10:00</div></div>
-<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🥣</span><span class="act-name">Breakfast</span></div><div class="match-bridge"></div><div class="match-chip">7:00</div></div>
-<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🧸</span><span class="act-name">Play time</span></div><div class="match-bridge"></div><div class="match-chip">8:00</div></div>
-<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🥪</span><span class="act-name">Lunch</span></div><div class="match-bridge"></div><div class="match-chip">1:00</div></div>
-<div class="match-row"><div class="act-chip"><span style="font-size:30px;">😴</span><span class="act-name">Nap</span></div><div class="match-bridge"></div><div class="match-chip">12:00</div></div>
-<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🌙</span><span class="act-name">Bedtime</span></div><div class="match-bridge"></div><div class="match-chip">9:00</div></div>
+<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🌅</span><span class="act-name">Wake up</span></div><div class="match-bridge"></div><div class="match-chip">12:00</div></div>
+<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🥣</span><span class="act-name">Breakfast</span></div><div class="match-bridge"></div><div class="match-chip">1:00</div></div>
+<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🧸</span><span class="act-name">Play time</span></div><div class="match-bridge"></div><div class="match-chip">9:00</div></div>
+<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🥪</span><span class="act-name">Lunch</span></div><div class="match-bridge"></div><div class="match-chip">7:00</div></div>
+<div class="match-row"><div class="act-chip"><span style="font-size:30px;">😴</span><span class="act-name">Nap</span></div><div class="match-bridge"></div><div class="match-chip">8:00</div></div>
+<div class="match-row"><div class="act-chip"><span style="font-size:30px;">🌙</span><span class="act-name">Bedtime</span></div><div class="match-bridge"></div><div class="match-chip">10:00</div></div>
     </div>
     <div class="dice-box">
       <div class="dice-num">🎲</div>
