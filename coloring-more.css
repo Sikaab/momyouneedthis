@@ -62,3 +62,24 @@
   .mini-gallery .gallery-item{transition:none}
   .mini-gallery .gallery-item:hover{transform:none}
 }
+
+/* Compact multi-sheet cards for big coloring pages. */
+.featured-resources.compact-section{padding:28px 18px}
+.sheet-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:stretch}
+.sheet-card{display:flex;flex-direction:column;background:#fff8fb;border:1px solid #f0dfe3;border-radius:16px;padding:10px}
+.sheet-card .printable-preview{max-width:none;margin:0}
+.sheet-card .printable-preview img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:none}
+.sheet-card .generator-bottom-cta{display:flex;flex:1;flex-direction:column;background:none;padding:10px 2px 2px;margin:0;border-radius:0;text-align:left}
+.sheet-card .sheet-cta>a:first-of-type{margin-top:auto}
+.sheet-card .sheet-cta h2,.sheet-card .sheet-cta h3,.sheet-card>h2{font-size:16px;line-height:1.3;margin:0 0 6px;text-align:left}
+.sheet-card .sheet-cta h2+p,.sheet-card .sheet-cta h3+p,.sheet-card>p{font-size:14px;line-height:1.5;margin:0 0 10px;text-align:left;max-width:none}
+.sheet-card>p{padding:10px 2px 0}
+.sheet-card .download-button{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;margin:6px 0 0;padding:8px 6px;font-size:13px;line-height:1.25;text-align:center}
+.sheet-card .generator-bottom-cta .free-note{font-size:12px;min-height:2.6em;margin:8px 0 0;text-align:center}
+@media(max-width:900px){.sheet-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){
+  .featured-resources.compact-section{padding:22px 10px}
+  .sheet-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .sheet-card{padding:7px;border-radius:13px}
+  .sheet-card .sheet-cta h2,.sheet-card .sheet-cta h3,.sheet-card>h2{font-size:15px}
+}
