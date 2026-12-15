@@ -37,3 +37,18 @@
 .flow-section li::before{content:"✓";position:absolute;left:0;top:0;color:#D05A82;font-weight:900;font-size:16px}.seo-steps{list-style:none;margin:0 auto;padding:0;max-width:720px;display:grid;gap:12px;counter-reset:seo-step}.seo-steps li{counter-increment:seo-step;position:relative;padding:18px 20px 18px 70px;background:#fffaf8;border:1px solid #f1e5e7;border-radius:18px;color:#5f5758;font-size:15px;line-height:1.6}.seo-steps li::before{content:counter(seo-step);position:absolute;left:20px;top:50%;transform:translateY(-50%);width:34px;height:34px;display:flex;align-items:center;justify-content:center;background:#e89aaa;border-radius:50%;color:#fff;font-size:15px;font-weight:900}.seo-steps li strong{color:#332b2b}@media (max-width:750px){.seo-steps li{padding:16px 16px 16px 62px;font-size:14px}.seo-steps li::before{left:16px}}.last-updated{font-size:14px;font-weight:400;color:#6d6d6d;margin-top:10px;margin-bottom:20px;line-height:1.3;text-align:center}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
 .explore-section{text-align:center}
+
+/* In-page category navigation for big multi-sheet pages, same pattern as
+   .blog-categories in blog.css. */
+.page-categories{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;max-width:900px;margin:35px auto 0;padding:0 15px}
+.page-categories a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;background:#ffffff;border:1px solid #f1e2e7;border-radius:999px;color:#332b2b;text-decoration:none;font-size:14px;font-weight:900;box-shadow:0 6px 18px rgba(70,35,45,.06);transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease}
+.page-categories a:hover{background:#e89aaa;border-color:#e89aaa;color:#ffffff;transform:translateY(-3px);box-shadow:0 10px 22px rgba(232,154,170,.25)}
+.featured-resources[id],.seo-section[id],.flow-section[id],.printable-preview[id],.sheet-card[id]{scroll-margin-top:20px}
+@media(max-width:650px){
+  .page-categories{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:28px auto 0;padding:0 12px}
+  .page-categories a{width:100%;box-sizing:border-box;min-height:44px;padding:0 10px;font-size:13px}
+  .page-categories a:last-child:nth-child(odd){grid-column:1 / -1}
+}
+.page-categories a{border-color:#f0e7df}
+.page-categories a:hover{background:#1d4f91;border-color:#1d4f91;box-shadow:0 7px 16px rgba(29,79,145,.2)}
+.page-categories a:focus-visible{outline:3px solid #1d4f91;outline-offset:3px}
