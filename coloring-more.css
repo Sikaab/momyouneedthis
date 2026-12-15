@@ -32,18 +32,6 @@
 .seo-table a{color:#B14C6E;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 .seo-table a:hover{color:#c03d5b}
 
-/* In-page category navigation for big multi-sheet pages, same pattern as
-   .blog-categories in blog.css. */
-.page-categories{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;max-width:900px;margin:35px auto 0;padding:0 15px}
-.page-categories a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;background:#ffffff;border:1px solid #f1e2e7;border-radius:999px;color:#332b2b;text-decoration:none;font-size:14px;font-weight:900;box-shadow:0 6px 18px rgba(70,35,45,.06);transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease}
-.page-categories a:hover{background:#e89aaa;border-color:#e89aaa;color:#ffffff;transform:translateY(-3px);box-shadow:0 10px 22px rgba(232,154,170,.25)}
-.featured-resources[id],.seo-section[id]{scroll-margin-top:20px}
-@media(max-width:650px){
-  .page-categories{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:28px auto 0;padding:0 12px}
-  .page-categories a{width:100%;box-sizing:border-box;min-height:44px;padding:0 10px;font-size:13px}
-  .page-categories a:last-child:nth-child(odd){grid-column:1 / -1}
-}
-
 /* Theme gallery for multi-sheet coloring pages. Append to shared /coloring-more.css. */
 .mini-gallery{max-width:900px;margin:40px auto;padding:0 16px;font-family:'Nunito','Nunito Fallback',system-ui,sans-serif}
 .mini-gallery h2{margin:0 0 8px;color:#332b2b;font-size:22px;font-weight:900}
@@ -95,6 +83,4 @@
 .compact-section .sheet-card .download-button{background:#1d4f91;color:#fff}
 .compact-section .sheet-card .print-btn{background:#fff!important;color:#1d4f91!important;border:2px solid #1d4f91!important}
 .compact-section .sheet-card .print-btn:hover{background:var(--compact-bg)!important}
-.compact-section .download-button:focus-visible,.page-categories a:focus-visible{outline:3px solid #1d4f91;outline-offset:3px}
-.page-categories a{border-color:#f0e7df}
-.page-categories a:hover{background:#1d4f91;border-color:#1d4f91;box-shadow:0 7px 16px rgba(29,79,145,.2)}
+.compact-section .download-button:focus-visible{outline:3px solid #1d4f91;outline-offset:3px}
