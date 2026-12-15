@@ -59,7 +59,7 @@
           "alt": "NUK learner cup 2 pack",
           "badge": "NEW BATTLE",
           "brand": "NUK",
-          "description": "Soft spout, easy-grip handles, and a 2-pack for the price of one — great value for the sippy-cup stage.",
+          "description": "Soft spout, easy-grip handles, and a 2-pack for the sippy-cup stage.",
           "id": "nuk-learner-cup",
           "image": "assets/products/nuk-learner-cup.jpg",
           "link": "https://www.amazon.com/dp/B09DNBZJKS?tag=momyouneedt09-20",
@@ -177,19 +177,19 @@
     },
     "under25": {
       "category": "under25",
-      "eyebrow": "💰 UNDER $25",
+      "eyebrow": "💰 SMALL FINDS",
       "filterTags": "trending favorite",
       "footer": "💗 Pick the one you'd actually want.",
       "headerLeft": "⚔️ HEAD TO HEAD",
       "headerRight": "MOM BATTLE",
-      "intro": "Small price. Big question. Which one wins?",
-      "productBadge": "UNDER $25",
+      "intro": "Small finds. Big question. Which one wins?",
+      "productBadge": "SMALL FIND",
       "products": [
         {
           "alt": "Baby Uma stroller hooks",
-          "badge": "UNDER $25",
+          "badge": "SMALL FIND",
           "brand": "Baby Uma",
-          "description": "Heavy-duty stroller hooks that hold diaper bags and groceries — the under-$25 upgrade every stroller needs.",
+          "description": "Heavy-duty stroller hooks that hold diaper bags and groceries — the small upgrade every stroller needs.",
           "id": "baby-uma-stroller-hooks",
           "image": "assets/products/baby-uma-stroller-hooks.jpg",
           "link": "https://www.amazon.com/dp/B01DPNDH8K?tag=momyouneedt09-20",
@@ -197,7 +197,7 @@
         },
         {
           "alt": "DualFerv stroller clips",
-          "badge": "UNDER $25",
+          "badge": "SMALL FIND",
           "brand": "DF DualFerv",
           "description": "Sturdy clips for bags, blankets, and toys — a simple fix for the eternal 'where do I hang this?' problem.",
           "id": "dualferv-stroller-clips",
@@ -208,7 +208,7 @@
       ],
       "resultText": "Your pick is saved.",
       "resultTitle": "You picked one!",
-      "title": "Mom Finds Under $25"
+      "title": "Small Mom Finds"
     }
   }
 }
