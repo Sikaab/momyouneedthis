@@ -83,3 +83,18 @@
   .sheet-card{padding:7px;border-radius:13px}
   .sheet-card .sheet-cta h2,.sheet-card .sheet-cta h3,.sheet-card>h2{font-size:15px}
 }
+
+/* Compact sections in the homepage free-library palette (home.css
+   .library-pick-yellow/blue/green/pink, .free-library-button).
+   Browsers without :nth-child(... of S) keep the yellow base. */
+.featured-resources.compact-section{--compact-bg:#fff8dc;--compact-border:#f4e6ae;background:var(--compact-bg);box-shadow:inset 0 0 0 1px var(--compact-border),0 10px 25px rgba(0,0,0,.05)}
+.featured-resources:nth-child(4n+2 of .compact-section){--compact-bg:#edf7ff;--compact-border:#d9ebf8}
+.featured-resources:nth-child(4n+3 of .compact-section){--compact-bg:#effaf2;--compact-border:#d9efdd}
+.featured-resources:nth-child(4n+4 of .compact-section){--compact-bg:#fff0f4;--compact-border:#f7dbe2}
+.compact-section .sheet-card{background:#fff;border-color:var(--compact-border)}
+.compact-section .sheet-card .download-button{background:#1d4f91;color:#fff}
+.compact-section .sheet-card .print-btn{background:#fff!important;color:#1d4f91!important;border:2px solid #1d4f91!important}
+.compact-section .sheet-card .print-btn:hover{background:var(--compact-bg)!important}
+.compact-section .download-button:focus-visible,.page-categories a:focus-visible{outline:3px solid #1d4f91;outline-offset:3px}
+.page-categories a{border-color:#f0e7df}
+.page-categories a:hover{background:#1d4f91;border-color:#1d4f91;box-shadow:0 7px 16px rgba(29,79,145,.2)}
