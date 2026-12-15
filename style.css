@@ -1515,3 +1515,18 @@ html{
         left: 16px;
     }
 }
+
+/* In-page category navigation for big multi-sheet pages, same pattern as
+   .blog-categories in blog.css. */
+.page-categories{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;max-width:900px;margin:35px auto 0;padding:0 15px}
+.page-categories a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;background:#ffffff;border:1px solid #f1e2e7;border-radius:999px;color:#332b2b;text-decoration:none;font-size:14px;font-weight:900;box-shadow:0 6px 18px rgba(70,35,45,.06);transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease}
+.page-categories a:hover{background:#e89aaa;border-color:#e89aaa;color:#ffffff;transform:translateY(-3px);box-shadow:0 10px 22px rgba(232,154,170,.25)}
+.featured-resources[id],.seo-section[id],.flow-section[id],.printable-preview[id],.sheet-card[id]{scroll-margin-top:20px}
+@media(max-width:650px){
+  .page-categories{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:28px auto 0;padding:0 12px}
+  .page-categories a{width:100%;box-sizing:border-box;min-height:44px;padding:0 10px;font-size:13px}
+  .page-categories a:last-child:nth-child(odd){grid-column:1 / -1}
+}
+.page-categories a{border-color:#f0e7df}
+.page-categories a:hover{background:#1d4f91;border-color:#1d4f91;box-shadow:0 7px 16px rgba(29,79,145,.2)}
+.page-categories a:focus-visible{outline:3px solid #1d4f91;outline-offset:3px}
