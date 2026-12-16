@@ -1308,7 +1308,6 @@ html{
   text-align:left;
 }
 
-/* ---- SEO sections & FAQ cards: new pattern (shared; was inline per-page) ---- */
 .seo-section{
   max-width:900px;
   margin:55px auto 0;
