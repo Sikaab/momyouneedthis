@@ -31,8 +31,6 @@
           "name": "Fisher-Price Soothe & Glow Seahorse"
         }
       ],
-      "resultText": "Your pick is saved.",
-      "resultTitle": "You picked one!",
       "title": "Which Baby Product Wins?"
     },
     "feeding": {
@@ -66,8 +64,6 @@
           "name": "NUK Learner Cup, 10oz 2-Pack"
         }
       ],
-      "resultText": "Your pick is saved.",
-      "resultTitle": "You picked one!",
       "title": "Feeding Favorites"
     },
     "potty": {
@@ -101,8 +97,6 @@
           "name": "Summer Infant My Size Potty"
         }
       ],
-      "resultText": "Your pick is saved.",
-      "resultTitle": "You picked one!",
       "title": "Potty Training Favorites"
     },
     "sleep": {
@@ -136,8 +130,6 @@
           "name": "Hatch Rest 2nd Gen"
         }
       ],
-      "resultText": "Your pick is saved.",
-      "resultTitle": "You picked one!",
       "title": "Which Sleep Helper Wins?"
     },
     "toddler": {
@@ -171,8 +163,6 @@
           "name": "Melissa & Doug Water Wow! Under the Sea"
         }
       ],
-      "resultText": "Your pick is saved.",
-      "resultTitle": "You picked one!",
       "title": "Toddler Favorites"
     },
     "under25": {
@@ -206,8 +196,6 @@
           "name": "DF DualFerv Stroller Clips, 2-Pack"
         }
       ],
-      "resultText": "Your pick is saved.",
-      "resultTitle": "You picked one!",
       "title": "Small Mom Finds"
     }
   }
