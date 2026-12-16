@@ -390,32 +390,6 @@ z-index:20;
 }
 
 /* =====================================================
-LEADING BADGE
-===================================================== */
-
-.battle-leader-badge{
-position:absolute;
-top:12px;
-left:12px;
-z-index:5;
-display:none;
-align-items:center;
-gap:4px;
-padding:6px 9px;
-border-radius:999px;
-background:#fff8e5;
-color:#9a6b00;
-border:1px solid #efd98f;
-font-size:10px;
-font-weight:900;
-letter-spacing:.4px;
-}
-
-.contender.leading .battle-leader-badge{
-display:inline-flex;
-}
-
-/* =====================================================
 TWO ANIMATED LEADER FIRES
 BOTH ON THE RIGHT SIDE
 ===================================================== */
@@ -686,47 +660,6 @@ max-width:260px;
 }
 
 /* =====================================================
-MOM SCORE
-FIXED TO THE BOTTOM OF CONTENT AREA
-===================================================== */
-
-.product-rating{
-display:flex;
-align-items:baseline;
-justify-content:center;
-gap:5px;
-
-margin-top:auto;
-margin-bottom:12px;
-padding:10px;
-background:#fff;
-border:1px solid #eee3e7;
-border-radius:14px;
-box-sizing:border-box;
-flex-shrink:0;
-
-}
-
-.product-rating span{
-color:#5f5f5f;
-font-size:10px;
-font-weight:900;
-letter-spacing:.3px;
-}
-
-.product-rating strong{
-color:#1d4f91;
-font-size:22px;
-font-weight:900;
-}
-
-.product-rating small{
-color:#6b6264;
-font-size:10px;
-font-weight:800;
-}
-
-/* =====================================================
 BUTTONS
 FIXED HEIGHT + SAME BOTTOM POSITION
 ===================================================== */
@@ -935,40 +868,6 @@ margin:5px 0 0;
 color:#5f5f5f;
 font-size:13px;
 font-weight:600;
-}
-
-/* =====================================================
-RESULT PERCENTAGES
-===================================================== */
-
-.result-percentages{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:10px;
-margin-top:14px;
-}
-
-.result-percentages div{
-padding:10px;
-background:#fff;
-border:1px solid #eee3e7;
-border-radius:13px;
-}
-
-.result-percentages span{
-display:block;
-color:#6b6264;
-font-size:9px;
-font-weight:900;
-letter-spacing:.5px;
-}
-
-.result-percentages strong{
-display:block;
-margin-top:3px;
-color:#1d4f91;
-font-size:22px;
-font-weight:900;
 }
 
 .your-position{
@@ -1238,13 +1137,6 @@ padding:4px 5px;
 font-size:7px;
 }
 
-.battle-leader-badge{
-top:6px;
-left:6px;
-padding:4px 5px;
-font-size:7px;
-}
-
 
 .leader-fire{
 font-size:16px;
@@ -1387,31 +1279,6 @@ line-height:1.35;
 }
 
 /* =================================================
-MOBILE MOM SCORE
-PUSHED TO SAME BOTTOM LEVEL
-================================================= */
-
-.product-rating{
-margin-top:auto;
-margin-bottom:8px;
-padding:7px 4px;
-border-radius:10px;
-gap:3px;
-}
-
-.product-rating span{
-font-size:7px;
-}
-
-.product-rating strong{
-font-size:17px;
-}
-
-.product-rating small{
-font-size:7px;
-}
-
-/* =================================================
 MOBILE BUTTONS
 IDENTICAL HEIGHT
 ================================================= */
@@ -1440,24 +1307,6 @@ font-size:15px;
 
 .battle-result > p{
 font-size:11px;
-}
-
-.result-percentages{
-gap:7px;
-margin-top:10px;
-}
-
-.result-percentages div{
-padding:8px 5px;
-border-radius:10px;
-}
-
-.result-percentages span{
-font-size:7px;
-}
-
-.result-percentages strong{
-font-size:18px;
 }
 
 .your-position{

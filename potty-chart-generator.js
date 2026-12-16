@@ -467,13 +467,13 @@ showEmailError(null);
 
 async function saveLead(){
 
-    console.log("saveLead started");
+
 
     const email =
     document.getElementById("emailInput").value.trim();
 
     if(!email){
-        console.log("No email");
+
         return false;
     }
 
@@ -515,7 +515,7 @@ async function saveLead(){
 
         ]);
 
-        console.log("Lead saved with ID:", docRef.id);
+
 
         return true;
 
