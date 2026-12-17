@@ -191,3 +191,40 @@
     display: none !important;
   }
 }
+
+/* Embed inside the FAQ (Option C, 2026-12-17): the embed control lives in the
+   last FAQ item instead of a standalone card under the tool. */
+.embed-offer-faq {
+  max-width: none;
+  margin: 4px 0 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  text-align: left;
+}
+.embed-offer-faq summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 4px;
+}
+.embed-offer-faq summary:hover { background: transparent; }
+.embed-offer-faq .embed-offer-title {
+  font-size: 15px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #b14c6e;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.embed-offer-faq summary::after { font-size: 18px; }
+.embed-offer-faq .embed-offer-panel {
+  margin-top: 10px;
+  padding: 20px 20px 22px;
+  background: #fff6ec;
+  border: 1px solid #f3d9e0;
+  border-radius: 18px;
+}
+.embed-faq-answer { margin: 0 0 2px; }
