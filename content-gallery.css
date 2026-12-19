@@ -233,8 +233,8 @@
         }
 .printable-preview img{height:auto !important;object-fit:contain;max-height:550px;width:auto !important;max-width:100% !important;display:block;margin:0 auto}
 .mini-gallery{max-width:900px;margin:24px auto;padding:0 16px;font-family:'Nunito','Nunito Fallback',system-ui,sans-serif}
-.mini-gallery h2{margin:0 0 8px;color:#332b2b;font-size:22px;font-weight:900}
-.mini-gallery .gallery-sub{margin:0 0 20px;color:#6d6566;font-size:15px;line-height:1.6}
+.mini-gallery h2{margin:0 0 8px;color:#332b2b;font-size:22px;font-weight:900;text-align:center}
+.mini-gallery .gallery-sub{margin:0 0 20px;color:#6d6566;font-size:15px;line-height:1.6;text-align:center}
 .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .gallery-item{display:block;background:#fff;border:2px solid #f3d9e0;border-radius:16px;overflow:hidden;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
 .gallery-item:hover,.gallery-item:focus{transform:translateY(-3px);box-shadow:0 10px 22px rgba(208,90,130,.18);outline:2px solid #e89aaa;outline-offset:2px}
