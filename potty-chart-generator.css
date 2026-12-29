@@ -1284,3 +1284,53 @@ text-decoration:underline;
 font-weight:400;
 
 }
+
+/* =====================================
+   PATCH 2 — THEME DECORATION BUBBLES
+   (.potty-preview is position:relative + overflow:hidden;
+   corner bubbles clip into soft arcs over the theme image)
+===================================== */
+
+.theme-decoration {
+
+position:absolute;
+
+inset:0;
+
+pointer-events:none;
+
+}
+
+.bubble {
+
+position:absolute;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.35);
+
+}
+
+.bubble-one {
+
+width:110px;
+
+height:110px;
+
+top:-30px;
+
+left:-30px;
+
+}
+
+.bubble-two {
+
+width:70px;
+
+height:70px;
+
+right:-18px;
+
+bottom:-18px;
+
+}

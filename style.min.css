@@ -72,3 +72,9 @@
   .sheet-card{padding:7px;border-radius:13px}
   .sheet-card .sheet-cta h3{font-size:15px}
 }
+
+/* ===== Patch 2: potty-benefit-grid on letter/potty worksheet pages (component mirror of potty-chart-generator.css BENEFITS block; that sheet is not loaded by these pages, and its own later-loaded rules still win on the potty page itself) ===== */
+.potty-benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.potty-benefit-grid div{background:#fff;padding:25px;border-radius:20px;box-shadow:0 5px 20px rgba(0,0,0,.06);font-weight:800;color:#332b2b;text-align:center}
+@media(max-width:850px){.potty-benefit-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){.potty-benefit-grid{grid-template-columns:1fr}}
