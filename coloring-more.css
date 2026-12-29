@@ -84,3 +84,26 @@
 .compact-section .sheet-card .print-btn{background:#fff!important;color:#1d4f91!important;border:2px solid #1d4f91!important}
 .compact-section .sheet-card .print-btn:hover{background:var(--compact-bg)!important}
 .compact-section .download-button:focus-visible{outline:3px solid #1d4f91;outline-offset:3px}
+
+/* ===== Big-page template classes (hanukkah/poppy/giraffe/dolphin family) ===== */
+.sheets-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:stretch}
+@media(max-width:900px){.sheets-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.sheets-grid{grid-template-columns:1fr 1fr;gap:10px}}
+.sheet-info{display:flex;flex:1;flex-direction:column;text-align:left;padding:10px 2px 2px}
+.sheet-info h3{margin:0 0 6px}
+.sheet-info p{margin:0 0 8px}
+.sheet-buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.btn-download{display:inline-flex;align-items:center;justify-content:center;background:#d3405e;color:#fff;padding:15px 25px;border-radius:50px;font-weight:900;text-decoration:none}
+.btn-download:hover{transform:translateY(-3px)}
+.btn-print{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#c33761;border:2px solid #e89aaa;padding:13px 23px;border-radius:50px;font-weight:900;font-family:inherit;cursor:pointer}
+.btn-print:hover{background:#fdf3f5;transform:translateY(-3px)}
+.section-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0}
+.section-pill{display:inline-block;background:#FFF6EC;color:#B14C6E;border:2px solid #E89AAA;border-radius:50px;padding:8px 16px;font-weight:800;text-decoration:none}
+.section-pill:hover{background:#FDF3F5}
+.age-table{width:100%;border-collapse:collapse;margin:22px 0;font-size:15px;line-height:1.55;color:#5f5758}
+.age-table th,.age-table td{padding:12px 14px;border:1px solid #f0dfe3;text-align:left;vertical-align:top;overflow-wrap:break-word}
+.age-table thead th{background:#FFF0F3;color:#2D1B2E;font-weight:900}
+.age-table tbody tr:nth-child(even){background:#fffaf8}
+.age-table a{color:#B14C6E;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.age-table a:hover{color:#c03d5b}
+@media(max-width:600px){.age-table{font-size:12px}.age-table th,.age-table td{padding:9px 8px}}
