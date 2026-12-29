@@ -1,7 +1,7 @@
 {
   "products": [
     {
-      "buttonText": "VIEW PRODUCT →",
+      "buttonText": "MORE DETAILS →",
       "category": "BABY",
       "description": "Hands-free step pedal, self-sealing system, and an Arm & Hammer baking-soda puck for odor control — and the pucks make refills cheaper over time than rival ring systems.",
       "featured": true,
@@ -10,10 +10,10 @@
       "image": "assets/products/munchkin-step-diaper-pail.jpg",
       "name": "Munchkin STEP Diaper Pail",
       "status": "survived",
-      "url": "https://www.amazon.com/dp/B01BDQDIGM?tag=momyouneedt09-20"
+      "url": "blog-mom-lab-munchkin-step-diaper-pail"
     },
     {
-      "buttonText": "VIEW PRODUCT →",
+      "buttonText": "MORE DETAILS →",
       "category": "TODDLER",
       "description": "Soft flaps keep snacks inside the cup instead of on the floor, stroller, or car seat — the diaper-bag staple for a reason.",
       "featured": false,
@@ -22,10 +22,10 @@
       "image": "assets/products/munchkin-snack-catcher.jpg",
       "name": "Munchkin Snack Catcher, 2-Pack",
       "status": "survived",
-      "url": "https://www.amazon.com/dp/B01GKZNWTO?tag=momyouneedt09-20"
+      "url": "blog-mom-lab-munchkin-snack-catcher"
     },
     {
-      "buttonText": "VIEW PRODUCT →",
+      "buttonText": "MORE DETAILS →",
       "category": "BATH & CARE",
       "description": "A quick-drying mesh caddy that hangs over the tub edge and corrals the rubber-duck pile — no more soggy toy soup.",
       "featured": false,
@@ -34,10 +34,10 @@
       "image": "assets/products/munchkin-super-scoop.jpg",
       "name": "Munchkin Super Scoop Bath Toy Storage",
       "status": "survived",
-      "url": "https://www.amazon.com/dp/B07W6LVCJH?tag=momyouneedt09-20"
+      "url": "blog-mom-lab-munchkin-super-scoop"
     },
     {
-      "buttonText": "VIEW PRODUCT →",
+      "buttonText": "MORE DETAILS →",
       "category": "MOM LIFE",
       "description": "Insulated stainless steel that keeps drinks cold for hours, with a sip-or-swig spout and locking push-button lid. A parent favorite for the diaper bag and stroller cup holder.",
       "featured": false,
@@ -46,10 +46,10 @@
       "image": "assets/products/owala-freesip.jpg",
       "name": "Owala FreeSip Insulated Water Bottle, 24oz",
       "status": "survived",
-      "url": "https://www.amazon.com/dp/B085DTZQNZ?tag=momyouneedt09-20"
+      "url": "blog-mom-lab-owala-freesip-24oz"
     },
     {
-      "buttonText": "VIEW PRODUCT →",
+      "buttonText": "MORE DETAILS →",
       "category": "BABY",
       "description": "The parent-powered nasal aspirator with hygiene filters. It looks alarming and works alarmingly well on a congested baby.",
       "featured": false,
@@ -58,10 +58,10 @@
       "image": "assets/products/nosefrida.jpg",
       "name": "Frida Baby NoseFrida SnotSucker",
       "status": "survived",
-      "url": "https://www.amazon.com/dp/B00RP0GHBO?tag=momyouneedt09-20"
+      "url": "blog-mom-lab-nosefrida-snotsucker"
     },
     {
-      "buttonText": "VIEW PRODUCT →",
+      "buttonText": "MORE DETAILS →",
       "category": "SKIP IT",
       "description": "Our official skip: wipes warmers are a common regret buy — room-temperature wipes do the job just fine, and warmers are known for drying wipes out. An easy save for your budget.",
       "featured": false,
@@ -70,7 +70,7 @@
       "image": "assets/products/wipes-warmer-skip.jpg",
       "name": "Prince Lionheart Ultimate Wipes Warmer",
       "status": "failed",
-      "url": "https://www.amazon.com/dp/B00008ODBG?tag=momyouneedt09-20"
+      "url": "blog-mom-lab-wipes-warmer-skip"
     }
   ]
 }

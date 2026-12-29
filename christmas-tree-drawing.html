@@ -325,38 +325,6 @@ Draw the plain tree (just steps 1 and 2), then let your kid decorate it however 
 <p>Once the basic tree is done, try these twists: draw presents stacked underneath, add a string of lights (tiny circles along the garland), or make a snowy tree with white crayon snow on the branches. Kids can also draw a whole forest of trees in different sizes — a whole Christmas tree farm on one page.</p>
 </section>
 
-<section class="supplies-affiliate">
-<h2>🛒 Our Favorite Drawing Supplies</h2>
-<p>These are the supplies we reach for in our own home — washable (because kids), quality paper, and enough colors to avoid fights.</p>
-<div class="affiliate-grid" id="drawingSuppliesGrid">
-<!-- Products loaded from drawing-supplies.json -->
-</div>
-<p class="affiliate-disclosure">As an Amazon Associate, MomYouNeedThis earns from qualifying purchases — at no extra cost to you.</p>
-</section>
-
-<script>
-(function() {
-  fetch('drawing-supplies.json')
-    .then(function(r) { return r.json(); })
-    .then(function(data) {
-      var grid = document.getElementById('drawingSuppliesGrid');
-      if (!grid || !data.products) return;
-      data.products.filter(function(p) { return !p.hidden; }).forEach(function(p) {
-        var card = document.createElement('a');
-        card.href = p.url;
-        card.target = '_blank';
-        card.rel = 'sponsored noopener';
-        card.className = 'affiliate-card';
-        card.innerHTML =
-          '<div class="affiliate-card-name">' + p.name + '</div>' +
-          '<div class="affiliate-card-desc">' + p.description + '</div>' +
-          '<span class="affiliate-card-btn">' + (p.buttonText || 'VIEW ON AMAZON →') + '</span>';
-        grid.appendChild(card);
-      });
-    })
-    .catch(function() {});
-})();
-</script>
 
 <section class="tips-card">
 <h2>💡 Christmas Tree Drawing Tips for Parents</h2>

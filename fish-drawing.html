@@ -340,38 +340,6 @@ Fill an aquarium: draw your fish three more times in different sizes on one page
 <p>Color the fish in rainbow stripes instead of orange, make a clownfish by widening the stripes and outlining them, draw a shark version by swapping the tail for a crescent and adding a bigger top fin, or fill the page with a school of fish in different sizes all facing the same way. A goldfish bowl around one small fish — one big circle — is another easy win.</p>
 </section>
 
-<section class="supplies-affiliate">
-<h2>🛒 Our Favorite Drawing Supplies</h2>
-<p>These are the supplies we reach for in our own home — washable (because kids), quality paper, and enough colors to avoid fights.</p>
-<div class="affiliate-grid" id="drawingSuppliesGrid">
-<!-- Products loaded from drawing-supplies.json -->
-</div>
-<p class="affiliate-disclosure">As an Amazon Associate, MomYouNeedThis earns from qualifying purchases — at no extra cost to you.</p>
-</section>
-
-<script>
-(function() {
-  fetch('drawing-supplies.json')
-    .then(function(r) { return r.json(); })
-    .then(function(data) {
-      var grid = document.getElementById('drawingSuppliesGrid');
-      if (!grid || !data.products) return;
-      data.products.filter(function(p) { return !p.hidden; }).forEach(function(p) {
-        var card = document.createElement('a');
-        card.href = p.url;
-        card.target = '_blank';
-        card.rel = 'sponsored noopener';
-        card.className = 'affiliate-card';
-        card.innerHTML =
-          '<div class="affiliate-card-name">' + p.name + '</div>' +
-          '<div class="affiliate-card-desc">' + p.description + '</div>' +
-          '<span class="affiliate-card-btn">' + (p.buttonText || 'VIEW ON AMAZON →') + '</span>';
-        grid.appendChild(card);
-      });
-    })
-    .catch(function() {});
-})();
-</script>
 
 <section class="tips-card">
 <h2>💡 Fish Drawing Tips for Parents</h2>

@@ -340,38 +340,6 @@ Every bunny needs a garden. Draw carrots around your finished rabbit — a trian
 <p>Once the bunny is easy, play with it: bend one ear down for a floppy-eared rabbit, or color it brown, white or patched like a real pet. An Easter version can hold a decorated egg or sit among drawn eggs and flowers, and a bedtime version looks sweet with closed curved eyes and a moon. Drawing a whole bunny family — big, medium and tiny, all from the same six steps — is a lovely way to practice big and small.</p>
 </section>
 
-<section class="supplies-affiliate">
-<h2>🛒 Our Favorite Drawing Supplies</h2>
-<p>These are the supplies we reach for in our own home — washable (because kids), quality paper, and enough colors to avoid fights.</p>
-<div class="affiliate-grid" id="drawingSuppliesGrid">
-<!-- Products loaded from drawing-supplies.json -->
-</div>
-<p class="affiliate-disclosure">As an Amazon Associate, MomYouNeedThis earns from qualifying purchases — at no extra cost to you.</p>
-</section>
-
-<script>
-(function() {
-  fetch('drawing-supplies.json')
-    .then(function(r) { return r.json(); })
-    .then(function(data) {
-      var grid = document.getElementById('drawingSuppliesGrid');
-      if (!grid || !data.products) return;
-      data.products.filter(function(p) { return !p.hidden; }).forEach(function(p) {
-        var card = document.createElement('a');
-        card.href = p.url;
-        card.target = '_blank';
-        card.rel = 'sponsored noopener';
-        card.className = 'affiliate-card';
-        card.innerHTML =
-          '<div class="affiliate-card-name">' + p.name + '</div>' +
-          '<div class="affiliate-card-desc">' + p.description + '</div>' +
-          '<span class="affiliate-card-btn">' + (p.buttonText || 'VIEW ON AMAZON →') + '</span>';
-        grid.appendChild(card);
-      });
-    })
-    .catch(function() {});
-})();
-</script>
 
 <section class="tips-card">
 <h2>💡 Rabbit Drawing Tips for Parents</h2>

@@ -344,38 +344,6 @@ Give your mushroom a forest floor: draw fallen leaves and a log at the sides, fe
 <p>Try a whole fairy ring of mushrooms drawn with the same steps in different sizes, a blue or purple spotted mushroom, a mushroom house with a tiny door in the stem and a round window in the cap, or a night scene with fireflies glowing around the grass.</p>
 </section>
 
-<section class="supplies-affiliate">
-<h2>🛒 Our Favorite Drawing Supplies</h2>
-<p>These are the supplies we reach for in our own home — washable (because kids), quality paper, and enough colors to avoid fights.</p>
-<div class="affiliate-grid" id="drawingSuppliesGrid">
-<!-- Products loaded from drawing-supplies.json -->
-</div>
-<p class="affiliate-disclosure">As an Amazon Associate, MomYouNeedThis earns from qualifying purchases — at no extra cost to you.</p>
-</section>
-
-<script>
-(function() {
-  fetch('drawing-supplies.json')
-    .then(function(r) { return r.json(); })
-    .then(function(data) {
-      var grid = document.getElementById('drawingSuppliesGrid');
-      if (!grid || !data.products) return;
-      data.products.filter(function(p) { return !p.hidden; }).forEach(function(p) {
-        var card = document.createElement('a');
-        card.href = p.url;
-        card.target = '_blank';
-        card.rel = 'sponsored noopener';
-        card.className = 'affiliate-card';
-        card.innerHTML =
-          '<div class="affiliate-card-name">' + p.name + '</div>' +
-          '<div class="affiliate-card-desc">' + p.description + '</div>' +
-          '<span class="affiliate-card-btn">' + (p.buttonText || 'VIEW ON AMAZON →') + '</span>';
-        grid.appendChild(card);
-      });
-    })
-    .catch(function() {});
-})();
-</script>
 
 <section class="tips-card">
 <h2>💡 Mushroom Drawing Tips for Parents</h2>
