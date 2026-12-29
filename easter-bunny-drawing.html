@@ -340,38 +340,6 @@ Turn the page into an egg hunt: keep the bunny's egg beside her, then hide three
 <p>Try a white bunny or a brown one, a blue bow for a boy bunny, a whole basket of eggs beside her instead of one, or spring flowers and grass along the bottom of the page. The egg's band can be recolored in stripes or dots at coloring time even though the drawing keeps the zigzag.</p>
 </section>
 
-<section class="supplies-affiliate">
-<h2>🛒 Our Favorite Drawing Supplies</h2>
-<p>These are the supplies we reach for in our own home — washable (because kids), quality paper, and enough colors to avoid fights.</p>
-<div class="affiliate-grid" id="drawingSuppliesGrid">
-<!-- Products loaded from drawing-supplies.json -->
-</div>
-<p class="affiliate-disclosure">As an Amazon Associate, MomYouNeedThis earns from qualifying purchases — at no extra cost to you.</p>
-</section>
-
-<script>
-(function() {
-  fetch('drawing-supplies.json')
-    .then(function(r) { return r.json(); })
-    .then(function(data) {
-      var grid = document.getElementById('drawingSuppliesGrid');
-      if (!grid || !data.products) return;
-      data.products.filter(function(p) { return !p.hidden; }).forEach(function(p) {
-        var card = document.createElement('a');
-        card.href = p.url;
-        card.target = '_blank';
-        card.rel = 'sponsored noopener';
-        card.className = 'affiliate-card';
-        card.innerHTML =
-          '<div class="affiliate-card-name">' + p.name + '</div>' +
-          '<div class="affiliate-card-desc">' + p.description + '</div>' +
-          '<span class="affiliate-card-btn">' + (p.buttonText || 'VIEW ON AMAZON →') + '</span>';
-        grid.appendChild(card);
-      });
-    })
-    .catch(function() {});
-})();
-</script>
 
 <section class="tips-card">
 <h2>💡 Easter Bunny Drawing Tips for Parents</h2>
