@@ -164,3 +164,124 @@
     transform:translateX(5px);
 
 }
+
+/* =========================================================
+   HUB DESIGN PASS — 2026-12-29 (prepared for approval)
+   "More coloring pages by topic" pattern: a .featured-resources
+   section whose groups are headed by <h3>. Diagnosis (computed
+   styles, live, 390px): .featured-resources h3 had NO rule in any
+   loaded stylesheet — it rendered at the UA default 18.72px/700
+   with margins 0/0 (style.min.css opens with a global margin
+   reset), glued to the previous group's cards while its own list
+   sat 30px below. The 27 topic links were full-width ~84px cards,
+   a ~2,600px wall of identical blocks with invisible group
+   structure. Fix: real group headings + the topic lists become
+   a chip index (the section's job is scanning, not selling one
+   page). Scoped with :has(> h3) so the h2-headed directory
+   sections that share .resource-links keep their big cards.
+   :has() is Baseline Widely Available (2023); chips keep a
+   44px minimum touch height per WCAG 2.5.5 / Modern Web
+   Guidance form-factor advice.
+========================================================= */
+
+.featured-resources > h3{
+    max-width:850px;
+    margin:40px auto 0;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    font-size:19px;
+    font-weight:900;
+    letter-spacing:-.2px;
+    line-height:1.25;
+    color:#2D1B2E;
+    text-align:center;
+}
+
+/* soft-pink hairlines on BOTH sides of the heading text — the
+   two rules are equal width (flex:1 each), so the heading sits
+   exactly on the section's centre axis, matching the site's
+   centered section headings (v2 revision, 2026-12-29: was a
+   left-anchored label with one rule filling to the right) */
+.featured-resources > h3::before,
+.featured-resources > h3::after{
+    content:"";
+    flex:1;
+    height:2px;
+    border-radius:999px;
+}
+.featured-resources > h3::before{
+    background:linear-gradient(90deg,#F9E9EE,#F0C6D2);
+}
+.featured-resources > h3::after{
+    background:linear-gradient(90deg,#F0C6D2,#F9E9EE);
+}
+
+.featured-resources > h3:first-of-type{
+    margin-top:10px;
+}
+
+/* tighten the gap between a group heading and its own list
+   (the base .resource-links margin-top:30px was measured for
+   the h2 directory sections) */
+.featured-resources:has(> h3) .resource-links{
+    margin-top:16px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.featured-resources:has(> h3) .resource-links li{
+    margin-bottom:0;
+}
+
+.featured-resources:has(> h3) .resource-links a{
+    display:inline-flex;
+    align-items:center;
+    min-height:44px;
+    padding:10px 16px;
+    background:#FFF8FB;
+    border:1px solid #F3D9E0;
+    border-radius:999px;
+    box-shadow:none;
+    font-size:15px;
+    font-weight:800;
+    line-height:1.25;
+    color:#332B2B;
+}
+
+.featured-resources:has(> h3) .resource-links a::after{
+    content:"→";
+    margin-left:8px;
+    font-weight:900;
+    color:#B14C6E;
+}
+
+.featured-resources:has(> h3) .resource-links a:hover{
+    background:#FFF0F3;
+    border-color:#E89AAA;
+    color:#2D1B2E;
+    transform:translateY(-1px);
+}
+
+/* visible keyboard focus for every hub link row/chip */
+.featured-resources .resource-links a:focus-visible,
+.seo-section .seo-links a:focus-visible{
+    outline:3px solid #D05A82;
+    outline-offset:2px;
+}
+
+@media (max-width:750px){
+    .featured-resources > h3{
+        font-size:18px;
+        margin-top:34px;
+    }
+    .featured-resources:has(> h3) .resource-links{
+        gap:8px;
+    }
+    .featured-resources:has(> h3) .resource-links a{
+        padding:10px 14px;
+        font-size:14.5px;
+    }
+}

@@ -95,3 +95,80 @@
     .seo-faq-item { padding: 18px; }
 }
 
+
+/* =========================================================
+   HUB DESIGN PASS — 2026-12-29 (prepared for approval)
+   Scoped to .free-page (the resource-hub family: free-coloring-
+   pages, learning-activities, educational-coloring-pages,
+   toddler-coloring-pages...). Diagnosis (computed styles,
+   live, 390px):
+   1) Plain prose <p> inside .seo-section had NO rule on pages
+      that don't load coloring-more.css — 16px/400 in body
+      near-black #332B2B, line-height normal, margin-bottom 0:
+      dense paragraphs butted together under the airy lead.
+      Fixed with the site's own prose recipe (the values
+      coloring-more.css already uses for .seo-section > p:
+      #5F5758 at 16px/1.75, 720px measure, 18px rhythm).
+   2) The "five printables" .seo-links anchors were hijacked
+      by style.min.css's prose-link rule
+      (.seo-section li a:not(.card-link) — underlined #B14C6E
+      700), which out-specifies .seo-links a; and the anchor
+      was inline, so only the text was tappable inside its
+      53px card row. PDF rows now make the WHOLE row the link
+      (44px+ target), restore the designed 900 near-black
+      label, and add a download glyph + PDF badge so the row
+      reads as a download, not a sentence link.
+========================================================= */
+
+.free-page .seo-section > p:not(.seo-lead){
+    max-width:720px;
+    margin:0 auto 18px;
+    color:#5F5758;
+    font-size:16px;
+    line-height:1.75;
+}
+
+.free-page .seo-section > p:not(.seo-lead):last-child{
+    margin-bottom:0;
+}
+
+/* PDF download rows: the anchor fills the card row */
+.free-page .seo-section .seo-links li:has(> a[href$=".pdf"]){
+    padding:0;
+}
+
+.free-page .seo-section .seo-links a[href$=".pdf"]{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    min-height:52px;
+    padding:16px 18px;
+    color:#332B2B;
+    font-size:15px;
+    font-weight:900;
+    line-height:1.4;
+    text-decoration:none;
+}
+
+.free-page .seo-section .seo-links a[href$=".pdf"]::before{
+    content:"⬇";
+    font-size:14px;
+    color:#B14C6E;
+}
+
+.free-page .seo-section .seo-links a[href$=".pdf"]::after{
+    content:"PDF";
+    margin-left:auto;
+    padding:4px 9px;
+    border-radius:999px;
+    background:#FFF0F3;
+    color:#B14C6E;
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:.08em;
+    line-height:1;
+}
+
+.free-page .seo-section .seo-links a[href$=".pdf"]:hover{
+    color:#C33761;
+}
