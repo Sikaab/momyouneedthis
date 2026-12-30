@@ -149,3 +149,33 @@
 .seo-section#facts ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 20px}
 .seo-section#facts li{color:#5f5758;font-size:15px}
 .seo-section#facts li strong{color:#2D1B2E}
+
+/* ===== Free-note meta line + centered button groups (sheet cards + Print All) =====
+   v2 (2026-12-29, replaces the v1 pill): Jessika rejected any background fill
+   around the "Free printable..." line ("No background color"). The note is
+   now a refined typographic meta line — the way a UI designer treats a
+   caption under a call-to-action: no fill, no border, just deliberate type.
+   Small size, extra-bold weight and a touch of letter-spacing set it apart
+   from body copy without a container; colour is the site's established
+   content-link pink #B14C6E (5.09:1 on white cards, 4.65:1 on the worksheet
+   CTA wash #FFF1F7 — AA pass on both). Generous top margin gives the line
+   air under the buttons; it is centered on the same axis as the (centered)
+   Print All button group and the centered card buttons. min-height keeps
+   one-line and two-line card notes the same height so card rows stay even
+   (replaces the old 2.6em trick). Card titles/descriptions stay left. */
+.sheet-card .free-note,
+.sheet-card .generator-bottom-cta .free-note{
+  display:block;text-align:center;
+  margin:12px auto 2px;padding:0;background:transparent;border-radius:0;
+  color:#B14C6E;font-size:12.5px;font-weight:800;letter-spacing:.04em;
+  line-height:1.45;min-height:2.9em;
+}
+#print-all .sheet-buttons{justify-content:center}
+#print-all .sheet-buttons .download-button{margin-left:0;margin-right:0}
+#print-all .free-note,
+.print-all-actions .free-note{
+  display:block;text-align:center;
+  margin:16px auto 0;padding:0;background:transparent;border-radius:0;
+  color:#B14C6E;font-size:13px;font-weight:800;letter-spacing:.04em;
+  line-height:1.45;
+}
