@@ -1,0 +1,73 @@
+category,year,est_injuries_under5,cases_under5,est_injuries_under18,cases_under18,reliable_u5
+Baby bouncer seats,2019,3738,117,3822,118,True
+Baby bouncer seats,2020,2246,110,2262,111,True
+Baby bouncer seats,2021,3122,139,3143,141,True
+Baby bouncer seats,2022,3045,125,3174,127,True
+Baby bouncer seats,2023,2796,107,2813,108,True
+Baby bouncer seats,2024,3992,181,4007,183,True
+Baby slings and carriers,2019,328,21,333,22,True
+Baby slings and carriers,2020,282,13,282,13,False
+Baby slings and carriers,2021,364,17,364,17,False
+Baby slings and carriers,2022,271,10,271,10,False
+Baby slings and carriers,2023,304,20,304,20,True
+Baby slings and carriers,2024,503,18,503,18,False
+Baby strollers,2019,8954,413,9541,428,True
+Baby strollers,2020,6023,314,6470,328,True
+Baby strollers,2021,8273,400,8588,413,True
+Baby strollers,2022,8723,392,9041,406,True
+Baby strollers,2023,9219,424,9650,441,True
+Baby strollers,2024,12796,508,13237,526,True
+Baby swings,2019,2558,81,2576,82,True
+Baby swings,2020,2215,94,2215,94,True
+Baby swings,2021,2371,112,2387,113,True
+Baby swings,2022,3069,91,3150,92,True
+Baby swings,2023,2559,78,2653,80,True
+Baby swings,2024,2719,96,2935,99,True
+Baby walkers and jumpers,2019,3252,137,3343,140,True
+Baby walkers and jumpers,2020,2697,157,2728,161,True
+Baby walkers and jumpers,2021,2395,129,2481,131,True
+Baby walkers and jumpers,2022,2905,124,3255,133,True
+Baby walkers and jumpers,2023,3881,151,4036,157,True
+Baby walkers and jumpers,2024,3989,191,4125,195,True
+Bassinets and cradles,2019,1149,50,1226,51,True
+Bassinets and cradles,2020,1156,58,1156,58,True
+Bassinets and cradles,2021,1617,69,1686,70,True
+Bassinets and cradles,2022,1919,79,1956,81,True
+Bassinets and cradles,2023,2094,73,2101,74,True
+Bassinets and cradles,2024,2387,111,2387,111,True
+Batteries (all types),2019,5254,203,7406,295,True
+Batteries (all types),2020,6603,331,9497,457,True
+Batteries (all types),2021,6707,321,8915,417,True
+Batteries (all types),2022,7242,318,9577,407,True
+Batteries (all types),2023,9362,328,11971,414,True
+Batteries (all types),2024,9230,349,12188,446,True
+Crib mattresses,2019,158,6,239,7,False
+Crib mattresses,2020,181,7,186,8,False
+Crib mattresses,2021,133,9,133,9,False
+Crib mattresses,2022,300,8,378,11,False
+Crib mattresses,2023,188,5,188,5,False
+Crib mattresses,2024,107,6,114,7,False
+Cribs (incl. portable),2019,13254,480,13483,491,True
+Cribs (incl. portable),2020,10031,501,10399,515,True
+Cribs (incl. portable),2021,11029,506,11688,525,True
+Cribs (incl. portable),2022,11397,453,11822,465,True
+Cribs (incl. portable),2023,11601,455,11850,465,True
+Cribs (incl. portable),2024,13784,489,14040,498,True
+"Dressers, desks and chests",2019,17552,661,42705,1556,True
+"Dressers, desks and chests",2020,16177,699,31210,1328,True
+"Dressers, desks and chests",2021,14561,629,33339,1346,True
+"Dressers, desks and chests",2022,14788,564,37887,1364,True
+"Dressers, desks and chests",2023,14598,514,35735,1256,True
+"Dressers, desks and chests",2024,15422,568,38217,1373,True
+High chairs and booster seats,2019,12795,533,13007,542,True
+High chairs and booster seats,2020,11189,557,11497,571,True
+High chairs and booster seats,2021,10823,548,10920,557,True
+High chairs and booster seats,2022,15819,571,16210,586,True
+High chairs and booster seats,2023,15306,547,15751,563,True
+High chairs and booster seats,2024,16701,631,16995,640,True
+Playpens and play yards,2019,2773,108,3018,112,True
+Playpens and play yards,2020,2339,103,2426,106,True
+Playpens and play yards,2021,2378,96,2509,98,True
+Playpens and play yards,2022,2600,100,2873,108,True
+Playpens and play yards,2023,3331,116,3443,122,True
+Playpens and play yards,2024,3531,120,3686,127,True

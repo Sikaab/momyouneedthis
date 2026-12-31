@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/embed.js"></script>
+<!-- Google tag (gtag.js) - deferred until interaction or idle, for performance -->
+<script>
+(function () {
+  var loaded = false;
+  function loadGA() {
+    if (loaded) return;
+    loaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-FE48KK6THQ';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-FE48KK6THQ');
+  }
+  ['scroll', 'click', 'keydown', 'touchstart', 'pointerdown'].forEach(function (event) {
+    window.addEventListener(event, loadGA, { once: true, passive: true });
+  });
+  if ('requestIdleCallback' in window) {
+    requestIdleCallback(loadGA, { timeout: 4000 });
+  }
+  window.addEventListener('load', function () { setTimeout(loadGA, 6000); });
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Does Paid Family Leave Increase Breastfeeding? Before-and-After Statistics by State | MomYouNeedThis</title>
+<meta name="description" content="Breastfeeding rates before and after paid family leave began in 9 US states, from CDC National Immunization Survey data (birth years 2000–2023) — and how states without paid leave changed over the same years.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://momyouneedthis.com/paid-leave-breastfeeding-statistics">
+<style>@font-face{font-family:'Nunito Fallback';src:local('Arial'),local('Liberation Sans');font-style:normal;font-weight:400;font-display:swap;ascent-override:101.1%;descent-override:35.3%;line-gap-override:0%;size-adjust:89.89%}@font-face{font-family:'Nunito Fallback';src:local('Arial'),local('Liberation Sans');font-style:normal;font-weight:500;font-display:swap;ascent-override:101.1%;descent-override:35.3%;line-gap-override:0%;size-adjust:90.58%}@font-face{font-family:'Nunito Fallback';src:local('Arial'),local('Liberation Sans');font-style:normal;font-weight:600;font-display:swap;ascent-override:101.1%;descent-override:35.3%;line-gap-override:0%;size-adjust:86.65%}@font-face{font-family:'Nunito Fallback';src:local('Arial'),local('Liberation Sans');font-style:normal;font-weight:700;font-display:swap;ascent-override:101.1%;descent-override:35.3%;line-gap-override:0%;size-adjust:88.12%}@font-face{font-family:'Nunito Fallback';src:local('Arial'),local('Liberation Sans');font-style:normal;font-weight:800;font-display:swap;ascent-override:101.1%;descent-override:35.3%;line-gap-override:0%;size-adjust:89.76%}@font-face{font-family:'Nunito Fallback';src:local('Arial'),local('Liberation Sans');font-style:normal;font-weight:900;font-display:swap;ascent-override:101.1%;descent-override:35.3%;line-gap-override:0%;size-adjust:91.41%}*{box-sizing:border-box;margin:0;padding:0}html,img{max-width:100%;height:auto}body{overflow-x:hidden;scroll-behavior:auto}body{background:#fffaf8;font-family:'Nunito','Nunito Fallback',sans-serif;color:#332b2b;width:100%;display:flex;justify-content:center}.page{width:100%;max-width:1100px;margin:0 auto;padding:0 20px 60px}@keyframes badgeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes badgePulse{0%{transform:scale(1);opacity:.5}50%{transform:scale(1.08);opacity:.2}100%{transform:scale(1);opacity:.5}}footer{margin-top:40px;background:#fff0f4;border-radius:25px;padding:25px 20px;text-align:center}.footer-logo img{width:55px;margin-bottom:10px}footer h3{font-size:20px;font-weight:900;margin-bottom:8px}footer p{color:#6d6d6d;font-size:14px;line-height:1.4}.footer-links{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin:15px 0}.footer-links a{text-decoration:none;color:#332b2b;font-size:14px;font-weight:700}.footer-bottom{border-top:1px solid #f2dce2;padding-top:12px}.footer-bottom p{margin:4px;font-size:12px}.featured-grid:has(>a:nth-child(2):last-child){grid-template-columns:1fr}@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.resource-page{text-align:center;padding:30px 0}.resource-page h1{font-size:50px;font-weight:900;margin:25px 0}.resource-page h1 span{display:block;color:#cb2f50}.resource-page h2{font-size:35px;margin-bottom:30px}.resource-page{text-align:center;padding:40px 0 16px}.resource-page h1{font-size:55px;font-weight:900;margin:25px 0;line-height:1.1}.resource-page h1 span{display:block;color:#cb2f50}@media(max-width:750px){.resource-page h1{font-size:38px}}html{scroll-behavior:smooth}@media(max-width:750px){.resource-page h1{font-size:38px}}@media(max-width:750px){@media(max-width:750px){.page{padding:0 16px 50px}.footer-links{flex-direction:column;gap:10px}}}.seo-section{max-width:900px;margin:55px auto 0;padding:45px 42px 50px;background:#ffffff;border:1px solid #eee5e7;border-radius:35px;box-shadow:0 12px 35px rgba(80,55,55,.06);font-family:'Nunito','Nunito Fallback',system-ui,sans-serif;text-align:left;position:relative;overflow:hidden}.seo-section::before{content:"";position:absolute;width:250px;height:250px;top:-145px;right:-90px;background:#ffe5ec;border-radius:50%;opacity:.65;pointer-events:none}.seo-section::after{content:"";position:absolute;width:190px;height:190px;bottom:-120px;left:-80px;background:#fff1c9;border-radius:50%;opacity:.55;pointer-events:none}.seo-section>*{position:relative;z-index:1}.seo-section .section-kicker{display:block;margin-bottom:10px;color:#c03d5b;font-size:11px;font-weight:900;letter-spacing:1px;text-transform:uppercase;text-align:center}.seo-section h2{max-width:700px;margin:0 auto 14px;color:#332b2b;font-size:clamp(26px,3.6vw,34px);line-height:1.15;letter-spacing:-.6px;font-weight:900;text-align:center}.seo-section h2::after{content:"";display:block;width:45px;height:3px;margin:16px auto 0;background:#e89aaa;border-radius:999px}.seo-lead{max-width:680px;margin:0 auto 26px;color:#6d6566;font-size:16px;line-height:1.7;text-align:center}.seo-faq{max-width:720px;margin:0 auto;display:grid;gap:12px}.seo-faq-item{padding:20px 22px;background:#fffaf8;border:1px solid #f0dfe3;border-radius:18px}.seo-faq-item h3{margin:0 0 8px;color:#332b2b;font-size:16px;line-height:1.4;font-weight:900}.seo-faq-item p{margin:0;color:#686061;font-size:14px;line-height:1.7}@media (max-width:750px){.seo-section{margin-top:40px;padding:35px 20px 38px;border-radius:28px}.seo-faq-item{padding:18px}}.quick-answer{max-width:900px;margin:16px auto 0;padding:28px 32px 28px 40px;background:#FFF0F3;border-left:6px solid #D05A82;font-family:'Nunito','Nunito Fallback',system-ui,sans-serif}.quick-answer h2{margin:0 0 12px;color:#B14C6E;font-size:18px;font-weight:900;text-align:left}.quick-answer p{margin:0;color:#2D1B2E;font-size:18px;line-height:1.7}.fact-box{max-width:900px;margin:24px auto;padding:28px 32px;background:#FFF6EC;font-family:'Nunito','Nunito Fallback',system-ui,sans-serif;text-align:left}.fact-box h2{margin:0 0 12px;color:#2D1B2E;font-size:17px;font-weight:900}.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}.article-section{
+    width: 100%;
+    margin: 0 0 85px;
+    scroll-margin-top: 30px;
+}.blog-grid{
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 0 auto;
+}.blog-card{
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    padding: 28px 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #f0e4e8;
+    border-radius: 24px;
+
+    box-shadow:
+        0 8px 25px rgba(70, 35, 45, 0.05);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}.blog-card:hover{
+    border-color: #efd0d8;
+
+    box-shadow:
+        0 15px 32px rgba(70, 35, 45, 0.09);
+}.blog-card-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    margin-bottom: 17px;
+
+    background: #fff5f8;
+
+    border-radius: 18px;
+
+    font-size: 28px;
+}.blog-card h3{
+    margin: 8px 0 11px;
+
+    color: #332b2b;
+
+    font-size: 20px;
+    line-height: 1.32;
+    font-weight: 900;
+}.blog-card p{
+    margin: 0 0 20px;
+
+    color: #706969;
+
+    font-size: 14px;
+    line-height: 1.62;
+}.blog-card a{
+    margin-top: auto;
+
+    color: #9e6773;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 900;
+
+    transition: color 0.2s ease;
+}.blog-card a:hover{
+    color: #9a5667;
+    text-decoration: underline;
+}@media (max-width: 900px){.blog-featured-grid,
+    .blog-grid{
+        grid-template-columns: 1fr 1fr;
+        max-width: 700px;
+    }.blog-featured-card:last-child,
+    .blog-card:last-child{
+        grid-column: 1 / -1;
+        max-width: 340px;
+        width: 100%;
+        justify-self: center;
+    }}@media (max-width: 650px){.article-section{
+        margin-bottom: 65px;
+    }.blog-grid{
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+
+        padding: 0 10px;
+    }.blog-card:last-child{
+        grid-column: auto;
+
+        max-width: none;
+    }.blog-card{
+        padding: 24px 20px;
+
+        border-radius: 21px;
+    }.blog-card h3{
+        font-size: 20px;
+    }}@media (max-width: 380px){.blog-card{
+        padding: 22px 18px;
+    }}.article-breadcrumbs{
+    max-width: 900px;
+    margin: 0 auto 25px;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #717171;
+    font-size: 13px;
+    font-weight: 700;
+}.article-breadcrumbs a{
+    color: #a35f70;
+    text-decoration: none;
+    font-weight: 900;
+}.article-breadcrumbs a:hover{
+    text-decoration: underline;
+}.article-header{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 20px 55px;
+    text-align: center;
+}.article-category{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    margin-bottom: 20px;
+    background: #fff0f5;
+    color: #9a5667;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: .5px;
+}.article-header h1{
+    max-width: 850px;
+    margin: 0 auto 22px;
+    color: #332b2b;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.08;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}.article-header h1 span{
+    display: block;
+    color: #d67087;
+}.article-intro{
+    max-width: 720px;
+    margin: 0 auto 25px;
+    color: #666;
+    font-size: 18px;
+    line-height: 1.7;
+}.article-meta{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #717171;
+    font-size: 13px;
+    font-weight: 700;
+}.article-content{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px 70px;
+}.article-section{
+    margin: 55px 0;
+}.article-content > .article-section:first-child{
+    margin-top: 20px;
+}.article-section h2{
+    margin: 0 0 18px;
+    color: #332b2b;
+    font-size: 31px;
+    line-height: 1.2;
+    font-weight: 900;
+    letter-spacing: -.5px;
+}.article-section p{
+    margin: 0 0 18px;
+    color: #626262;
+    font-size: 16px;
+    line-height: 1.8;
+}.article-section strong{
+    color: #403737;
+}.related-guides{
+    max-width: 950px;
+    margin: 70px auto;
+    padding: 0 20px;
+}.section-heading{
+    margin-bottom: 28px;
+    text-align: center;
+}.section-heading > span{
+    color: #9a5667;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: .6px;
+}.section-heading h2{
+    max-width: 700px;
+    margin: 10px auto 0;
+    color: #332b2b;
+    font-size: 31px;
+    line-height: 1.25;
+    font-weight: 900;
+}@media (max-width: 800px){.article-header{
+        padding: 15px 15px 40px;
+    }.article-header h1{
+        font-size: 39px;
+        letter-spacing: -.8px;
+    }.article-header h1 span{
+        display: inline;
+    }.article-intro{
+        font-size: 16px;
+        line-height: 1.65;
+    }.article-content{
+        padding: 0 15px 55px;
+    }.article-section{
+        margin: 45px 0;
+    }.article-section h2{
+        font-size: 27px;
+    }}@media (max-width: 500px){.article-breadcrumbs{
+        font-size: 12px;
+        margin-bottom: 15px;
+    }.article-header h1{
+        font-size: 33px;
+    }.article-category{
+        font-size: 11px;
+        padding: 9px 15px;
+    }.article-section p,
+    .article-section li{
+        font-size: 15px;
+    }}body.research-page .seo-faq.method-compact{ gap:8px }body.research-page .seo-faq.method-compact .seo-faq-item{ padding:12px 16px }body.research-page .seo-faq.method-compact .seo-faq-item h3{ font-size:15px;margin:0 0 3px }body.research-page .seo-faq.method-compact .seo-faq-item p{ font-size:13.5px;line-height:1.55 }body.research-page .seo-faq.method-compact .seo-faq-item p a{ color:#B14C6E;font-weight:700;text-decoration:underline }body.research-page .article-section figure{ margin:26px auto 30px }body.research-page .seo-source-note{ max-width:100% }body.research-page .quick-answer p{ font-size:16px;line-height:1.65 }body.research-page .quick-answer h2{ font-size:16px }body.research-page .quick-answer{ margin-top:40px }body.research-page .fact-box{ margin-top:40px }body.research-page .seo-section{
+            max-width: 900px;
+            margin: 55px auto 0;
+            padding: 45px 42px 50px;
+            background: #ffffff;
+            border: 1px solid #eee5e7;
+            border-radius: 35px;
+            box-shadow: 0 12px 35px rgba(80, 55, 55, 0.06);
+            font-family: 'Nunito','Nunito Fallback', system-ui, sans-serif;
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+        }body.research-page .seo-section::before{
+            content: "";
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            top: -145px;
+            right: -90px;
+            background: #ffe5ec;
+            border-radius: 50%;
+            opacity: .65;
+            pointer-events: none;
+        }body.research-page .seo-section::after{
+            content: "";
+            position: absolute;
+            width: 190px;
+            height: 190px;
+            bottom: -120px;
+            left: -80px;
+            background: #fff1c9;
+            border-radius: 50%;
+            opacity: .55;
+            pointer-events: none;
+        }body.research-page .seo-section > *{
+            position: relative;
+            z-index: 1;
+        }body.research-page .seo-section .section-kicker{
+            display: block;
+            margin-bottom: 10px;
+            color:#c03d5b;
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            text-align: center;
+        }body.research-page .seo-section h2{
+            max-width: 700px;
+            margin: 0 auto 14px;
+            color: #332b2b;
+            font-size: clamp(26px, 3.6vw, 34px);
+            line-height: 1.15;
+            letter-spacing: -.6px;
+            font-weight: 900;
+            text-align: center;
+        }body.research-page .seo-section h2::after{
+            content: "";
+            display: block;
+            width: 45px;
+            height: 3px;
+            margin: 16px auto 0;
+            background: #e89aaa;
+            border-radius: 999px;
+        }body.research-page .seo-lead{
+            max-width: 680px;
+            margin: 0 auto 26px;
+            color: #6d6566;
+            font-size: 16px;
+            line-height: 1.7;
+            text-align: center;
+        }body.research-page .seo-table{
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            line-height: 1.45;
+        }body.research-page .seo-table th, body.research-page .seo-table td{
+            text-align: left;
+            padding: 12px 14px;
+            border-bottom: 1px solid #f0e5e8;
+        }body.research-page .seo-table thead th{
+            background: #fff5f8;
+            color:#c03d5b;
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: .6px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }body.research-page .seo-table thead th:first-child{
+            border-radius: 12px 0 0 0;
+        }body.research-page .seo-table thead th:last-child{
+            border-radius: 0 12px 0 0;
+        }body.research-page .seo-table tbody td:first-child{
+            font-weight: 800;
+            color: #332b2b;
+        }body.research-page .seo-table caption{
+            caption-side: top;
+            padding-bottom: 10px;
+            font-size: 13px;
+            font-weight: 800;
+            color: #8a8384;
+            text-align: left;
+        }body.research-page .seo-source-note{
+            margin: 16px auto 0;
+            max-width: 720px;
+            font-size: 12.5px;
+            line-height: 1.6;
+            color:#6d6d6d;
+            text-align: left;
+        }@media (max-width: 750px){body.research-page .seo-section{
+                margin-top: 40px;
+                padding: 35px 20px 38px;
+                border-radius: 28px;
+            }body.research-page .seo-faq-item{
+                padding: 18px;
+            }body.research-page .seo-table{
+                font-size: 12px;
+            }body.research-page .seo-table th, body.research-page .seo-table td{
+                padding: 9px 8px;
+            }body.research-page .seo-table thead th{
+                white-space: normal;
+            }}body.research-page .seo-faq{
+            max-width: 720px;
+            margin: 0 auto;
+            display: grid;
+            gap: 12px;
+        }body.research-page .seo-faq-item{
+            padding: 20px 22px;
+            background: #fffaf8;
+            border: 1px solid #f0dfe3;
+            border-radius: 18px;
+        }body.research-page .seo-faq-item h3{
+            margin: 0 0 8px;
+            color: #332b2b;
+            font-size: 16px;
+            line-height: 1.4;
+            font-weight: 900;
+        }body.research-page .seo-faq-item p{
+            margin: 0;
+            color: #686061;
+            font-size: 14px;
+            line-height: 1.7;
+        }@media (max-width: 750px){body.research-page .seo-section{
+                margin-top: 40px;
+                padding: 35px 20px 38px;
+                border-radius: 28px;
+            }body.research-page .seo-faq-item{
+                padding: 18px;
+            }body.research-page .seo-table{
+                font-size: 12px;
+            }body.research-page .seo-table th, body.research-page .seo-table td{
+                padding: 9px 8px;
+            }body.research-page .seo-table thead th{
+                white-space: normal;
+            }}body.research-page .related-guides{ margin-top: 15px; }.article-section p a{color:#B14C6E;font-weight:700;text-decoration:underline}</style>
+<link rel="stylesheet" href="/style.min.css"><link rel="stylesheet" href="/blog.css"><link rel="stylesheet" href="/blog-post.css">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/nunito-latin.woff2" crossorigin>
+<meta property="og:title" content="Does Paid Family Leave Increase Breastfeeding? Before-and-After Statistics by State | MomYouNeedThis">
+<meta property="og:description" content="Breastfeeding rates before and after paid family leave began in 9 US states, from CDC National Immunization Survey data (birth years 2000–2023) — and how states without paid leave changed over the same years.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://momyouneedthis.com/paid-leave-breastfeeding-statistics">
+<meta property="og:image" content="https://momyouneedthis.com/assets/og-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:image" content="https://momyouneedthis.com/assets/og-share.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Did breastfeeding increase after paid family leave started?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, in raw terms. The share of babies breastfed at 6 months rose in all 8 states that have an after window in the data, by an average of 3.1 percentage points (comparing the three birth years before with the first three after, where available). The 9th program state, Colorado (benefits from 2024), has no after window yet. California rose most, +7.0 points from its 2004 start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Did paid family leave cause breastfeeding to increase?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This data can't support that claim. Over the same before/after windows, states without paid leave rose by +3.4 points at 6 months \u2014 slightly more than the paid-leave states' +3.1. The paid-leave advantage averages to about zero, so the increases look like part of the nationwide rise in breastfeeding, not a measurable leave effect."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which state saw the biggest breastfeeding increase after paid leave?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "California: breastfeeding at 6 months rose from 48.3% to 55.3% (+7.0 points) around its 2004 program start, beating the non-leave-state trend by +2.7 points. Connecticut posted the biggest 12-month gain, +10.0 points (35.7% to 45.7%) after its 2022 start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which states have paid family leave, and when did benefits start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nine states had benefits payable by 2024: California (2004), New Jersey (2009), Rhode Island (2014), New York (2018), Washington (2020), Massachusetts (2021), Connecticut (2022), Oregon (2023) and Colorado (2024). This page uses benefit start years, not the years the laws were signed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does the breastfeeding data come from?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The CDC's National Immunization Survey breastfeeding rates, published by state and birth year (2000\u20132023) on data.cdc.gov. MomYouNeedThis joined those rates to each state's paid-leave benefit start year and published the joined table as an open dataset linked from this page."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://momyouneedthis.com/"}, {"@type": "ListItem", "position": 2, "name": "Parenting Statistics", "item": "https://momyouneedthis.com/parenting-statistics"}, {"@type": "ListItem", "position": 3, "name": "Paid Leave & Breastfeeding", "item": "https://momyouneedthis.com/paid-leave-breastfeeding-statistics"}]}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://momyouneedthis.com/paid-leave-breastfeeding-statistics",
+  "dateModified": "2026-12-30"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Paid Leave and Breastfeeding Statistics \u2014 State-by-State Before and After",
+  "url": "https://momyouneedthis.com/paid-leave-breastfeeding-statistics",
+  "description": "CDC National Immunization Survey breastfeeding rates by state and birth year (2000\u20132023) joined to state paid family leave benefit start years, with before/after and versus-non-leave-state comparisons.",
+  "dateModified": "2026-12-30",
+  "creator": {
+    "@type": "Organization",
+    "name": "MomYouNeedThis",
+    "url": "https://momyouneedthis.com/"
+  },
+  "variableMeasured": [
+    "Share of infants breastfed at 6 and 12 months, by state and birth year",
+    "Share of infants exclusively breastfed through 3 and 6 months",
+    "State paid family leave benefit start year"
+  ],
+  "citation": [
+    "https://data.cdc.gov/NCHS/Nutrition-Physical-Activity-and-Obesity-National-I/8hxn-cvik"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://momyouneedthis.com/data/paid-leave-breastfeeding-panel.csv"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/embed.css">
+</head>
+<body class="research-page">
+<div class="page">
+<main>
+<section class="resource-page">
+<div class="article-breadcrumbs">
+<a href="blog">Mom Tips &amp; Guides</a>
+<span>›</span>
+<a href="parenting-statistics">Parenting Statistics</a>
+<span>›</span>
+<span>Paid Leave &amp; Breastfeeding</span>
+</div>
+<header class="article-header">
+<span class="article-category">
+📊 PARENTING STATISTICS &amp; RESEARCH
+</span>
+<h1>
+Paid Leave and Breastfeeding Statistics <span>Did Babies Breastfeed Longer After Paid Leave Began? The State-by-State Answer</span>
+</h1>
+<p class="article-intro">
+Nine US states now pay parents to take leave after a baby arrives. The obvious question — do babies in those states breastfeed longer once leave is paid? — has never been answered with one open table. So we built it: CDC breastfeeding rates for every state and birth year from 2000 to 2023, lined up against the year each state's paid leave benefits actually began, with the before-and-after math done for you — and an honest comparison against the states that never passed a law.
+</p>
+<div class="article-meta">
+<span>💗 MomYouNeedThis</span>
+<span>•</span>
+<span>Last updated: December 30, 2026</span>
+</div>
+</header>
+<p class="last-updated">Last updated: <time datetime="2026-12-30">December 30, 2026</time></p>
+<section class="quick-answer">
+<h2>Quick Answer</h2>
+<p>Breastfeeding at 6 months rose in all 8 states that have data after paid family leave benefits began — by an average of 3.1 percentage points. (The 9th program state, Colorado, has no after window in the data yet.) But it rose just as fast in states without paid leave (+3.4 points over the same years), so the honest headline is that America's breastfeeding gains are nationwide, not a paid-leave effect.</p>
+</section>
+<section class="fact-box">
+<h2>At a Glance</h2>
+<table class="seo-table">
+<caption class="visually-hidden">Key findings: breastfeeding at 6 months before and after paid family leave, versus states without paid leave.</caption>
+<thead>
+<tr><th>Finding</th><th>Number</th></tr>
+</thead>
+<tbody>
+<tr><td>States where breastfeeding at 6 months rose after paid leave began</td><td>8 of 8 measurable</td></tr>
+<tr><td>Average rise in paid-leave states</td><td>+3.1 pts</td></tr>
+<tr><td>Rise over the same years in states without paid leave</td><td>+3.4 pts</td></tr>
+<tr><td>Biggest state rise (California, from 2004)</td><td>+7.0 pts</td></tr>
+</tbody>
+</table>
+<p class="seo-source-note">Source: MomYouNeedThis analysis of CDC National Immunization Survey breastfeeding data (birth years 2000–2023), joined to state paid-leave benefit start dates. Full dataset linked below.</p>
+</section>
+<article class="article-content">
+<section class="article-section">
+<h2>
+📈 Did Breastfeeding Rise After Paid Leave Began?
+</h2>
+<p class="seo-lead">
+Yes — in almost every state that tried it. The rise is real; what it means is the next section.
+</p>
+<p>
+Nine states had paid family leave benefits payable by 2024: California (2004), New Jersey (2009), Rhode Island (2014), New York (2018), Washington (2020), Massachusetts (2021), Connecticut (2022), Oregon (2023) and Colorado (2024). For each one, we averaged the share of babies still breastfeeding at 6 months over the three birth years before benefits began, and the first three birth years after.
+</p>
+<table class="seo-table">
+<caption class="visually-hidden">Percentage of infants breastfed at 6 months, average of the three birth years before paid leave benefits began versus the first three birth years after, for the eight states with an after window in the data.</caption>
+<thead>
+<tr><th>State (benefits began)</th><th>Breastfed at 6 months — 3 yrs before</th><th>Breastfed at 6 months — after (up to 3 yrs)</th><th>Change</th></tr>
+</thead>
+<tbody>
+<tr><td>California (2004)</td><td>48.3%</td><td>55.3%</td><td>+7.0 pts</td></tr>
+<tr><td>New Jersey (2009)</td><td>47.8%</td><td>50.6%</td><td>+2.9 pts</td></tr>
+<tr><td>Rhode Island (2014)</td><td>48.1%</td><td>51.4%</td><td>+3.3 pts</td></tr>
+<tr><td>New York (2018)</td><td>59.5%</td><td>60.2%</td><td>+0.6 pts</td></tr>
+<tr><td>Washington (2020)</td><td>70.7%</td><td>71.0%</td><td>+0.3 pts</td></tr>
+<tr><td>Massachusetts (2021)</td><td>63.2%</td><td>66.6%</td><td>+3.4 pts</td></tr>
+<tr><td>Connecticut (2022)</td><td>59.3%</td><td>64.7%</td><td>+5.4 pts</td></tr>
+<tr><td>Oregon (2023)</td><td>70.7%</td><td>72.2%</td><td>+1.5 pts</td></tr>
+</tbody>
+</table>
+<p class="seo-source-note">Averages of CDC National Immunization Survey state rates. Oregon's after window is a single birth year (2023) and Connecticut's is two (2022–2023), because the survey data ends with the 2023 birth year; Colorado's benefits began in 2024, so it has no after window yet. Oregon's single after year is weaker still: Paid Leave Oregon benefits only began in September 2023, so most babies born that year arrived before any parent could claim them — read that cohort as essentially unexposed.</p>
+<p>
+All eight states with an after window rose. California — the first state in, in 2004 — rose the most, from 48.3% to 55.3% of babies breastfed at 6 months. Connecticut jumped 5.4 points and also posted the biggest 12-month gain of any state (+10.0 points, from 35.7% to 45.7%). Only Washington was essentially flat at 6 months (+0.3 points) — and Washington started from one of the highest rates in the country.
+</p>
+</section>
+<section class="article-section">
+<h2>
+🤔 So Did Paid Leave Cause It?
+</h2>
+<p class="seo-lead">
+On this data, no — or at least, not measurably. Breastfeeding rose just as much in the states that never passed a paid-leave law.
+</p>
+<p>
+A before-and-after rise can fool you, because breastfeeding has been climbing across America for two decades for many reasons — hospital practices, workplace pumps, public-health campaigns. The fair test is whether paid-leave states rose <em>faster</em> than other states over the exact same years. They did not:
+</p>
+<table class="seo-table">
+<caption class="visually-hidden">Change in the share of infants breastfed at 6 months after paid leave began, compared with the change over the same years in states without paid leave.</caption>
+<thead>
+<tr><th>Comparison</th><th>Change in breastfed at 6 months</th></tr>
+</thead>
+<tbody>
+<tr><td>Paid-leave states (average of 8 states)</td><td>+3.1 pts</td></tr>
+<tr><td>States without paid leave, same years</td><td>+3.4 pts</td></tr>
+<tr><td>Paid-leave advantage</td><td>−0.4 pts (none)</td></tr>
+</tbody>
+</table>
+<p class="seo-source-note">Each paid-leave state's change is compared with the average change across all non-program states over that state's own before/after window; figures shown are the averages across the eight states with an after window.</p>
+<p>
+Two states do stand out above the national trend: California beat the non-leave trend by +2.7 points at 6 months, and Connecticut beat it by +6.1 points at 12 months. But Rhode Island, Washington and Oregon rose <em>slower</em> than states without leave over their windows. Averaged out, the paid-leave advantage is zero — which is itself a finding worth knowing before anyone quotes the raw before-and-after numbers at you.
+</p>
+<p>
+What this page cannot do is prove paid leave has no effect: these are state-level survey averages, not a study of individual mothers, and states that pass paid leave differ from other states in many ways. What it can do — for the first time in one open table — is show exactly what happened to breastfeeding in every state, before and after each law, next to the national trend.
+</p>
+</section>
+<section class="article-section">
+<h2>
+🍼 What About Exclusive Breastfeeding?
+</h2>
+<p class="seo-lead">
+The exclusive-breastfeeding picture is weaker and more mixed than the any-breastfeeding picture.
+</p>
+<p>
+Exclusive breastfeeding through 6 months rose after paid leave began in 5 of the 7 states with the data (average +2.1 points) — led by Rhode Island (+4.8 points) and New Jersey (+4.3 points) — but fell in New York (−0.4 points) and Oregon (−0.8 points), and it rose by about the same amount (+2.4 points) in states without paid leave over the same years. At 12 months of any breastfeeding, paid-leave states averaged +3.7 points, with 7 of the 8 measurable states rising. The full state-by-state numbers for every indicator — ever breastfed, 6 and 12 months, exclusive at 3 and 6 months — are in the downloadable dataset below.
+</p>
+</section>
+<section class="article-section">
+<h2>🔍 Method &amp; Sources</h2>
+<p class="seo-lead">Every figure on this page comes from the two sources below, joined on state and birth year. The analysis code and the exact before/after definitions are published with the dataset.</p>
+<div class="seo-faq method-compact">
+<div class="seo-faq-item"><h3>CDC National Immunization Survey — Breastfeeding Rates (birth years 2000–2023)</h3><p>The CDC's published state breastfeeding rates (initiation, any and exclusive breastfeeding at 3, 6 and 12 months) for US children, downloaded from data.cdc.gov (dataset 8hxn-cvik). US federal public domain. <a href="https://data.cdc.gov/NCHS/Nutrition-Physical-Activity-and-Obesity-National-I/8hxn-cvik">data.cdc.gov</a></p></div><div class="seo-faq-item"><h3>State paid family leave benefit start dates (reference table built for this page)</h3><p>The year paid benefits first became payable in each state — California 2004, New Jersey 2009, Rhode Island 2014, New York 2018, Washington 2020, Massachusetts 2021, Connecticut 2022, Oregon 2023, Colorado 2024 — compiled from the US Department of Labor's state paid leave law table and state program pages. Benefit start years are used, not law-signing years, because only payable benefits can affect a birth year.</p></div>
+</div>
+<p class="seo-source-note">If you cite these statistics, please credit the original sources above — and link back to this page so your readers can trace every number to its source.</p>
+</section>
+<section class="article-section" id="data-download-and-citation">
+<span class="section-kicker">📥 USE THIS DATA</span>
+<h2>📥 Download the Data and How to Cite It</h2>
+<p>The complete joined dataset — every state, every birth year 2000–2023, all five breastfeeding indicators, each state's paid-leave start year and before/after flags, plus the state-by-state before/after and versus-non-leave-state tables — is published as an open dataset (CC BY 4.0) so journalists and researchers can check or reuse every number: <a href="/data/paid-leave-breastfeeding-panel.csv" download>paid leave × breastfeeding panel, by state and birth year (CSV)</a>. The dataset is also deposited on Zenodo for permanent citation (DOI added when the deposit goes live).</p>
+<h3>Limitations — read the years with the numbers</h3>
+<p>These are survey-based state averages from the CDC National Immunization Survey, not individual-level records, so they cannot prove that paid leave caused — or failed to cause — any change; states differ in income, education, hospital practices and demographics, none of which are adjusted for here. Before/after windows are the three birth years before a state's benefit start year versus the first three birth years from the start year, truncated where the survey data ends (2023): Oregon's after window is one year, Connecticut's is two, and Colorado (2024) has none yet. Oregon's single after year is a mostly unexposed cohort: benefits began in September 2023, so most 2023 births predate eligibility. California's exclusive-breastfeeding before window is empty because the exclusive indicators start with the 2004 birth year in this dataset. Treat single-state, single-window changes as descriptive, not causal.</p>
+<h3>How to cite this page</h3>
+<p class="seo-source-note">MomYouNeedThis (2026). <em>Paid Leave and Breastfeeding Statistics — Did Babies Breastfeed Longer After Paid Leave Began?</em> https://momyouneedthis.com/paid-leave-breastfeeding-statistics — Original sources: CDC National Immunization Survey breastfeeding rates via data.cdc.gov (dataset 8hxn-cvik); US Department of Labor and state paid family leave program pages (benefit start years).</p>
+<h3>When this page is updated</h3>
+<p>This page is updated when the CDC publishes a new birth year of National Immunization Survey breastfeeding rates, and when a new state's paid leave benefits become payable (Minnesota and Maryland are scheduled next).</p>
+<h3>Free tools for the feeding year</h3>
+<p>Track feeds, sleep and milestones with the free <a href="baby-tracker">baby tracker</a> and plan rest with the <a href="sleep-schedule-generator">sleep schedule generator</a>.</p>
+</section>
+</article>
+<!-- =========================
+     RELATED GUIDES
+========================= -->
+<section class="related-guides">
+<div class="section-heading">
+<span>Keep Exploring</span>
+<h2>
+🧭 What's Next
+</h2>
+</div>
+<div class="blog-grid">
+<article class="blog-card">
+
+<div class="blog-card-icon">
+📊
+</div>
+
+<h3>
+Parenting Statistics
+</h3>
+
+<p>The research hub for this page — every MomYouNeedThis data report in one place, from childcare costs by state to what moms actually search for. <a href="parenting-statistics">Browse all the reports</a>.</p>
+
+</article>
+<article class="blog-card">
+
+<div class="blog-card-icon">
+👶
+</div>
+
+<h3>
+Baby Guides
+</h3>
+
+<p>Feeding and leave shape the first year. Sleep, routines and essentials for the first year, all in one hub. <a href="baby-guides">Browse baby guides</a>.</p>
+
+</article>
+<article class="blog-card">
+
+<div class="blog-card-icon">
+🧸
+</div>
+
+<h3>
+Toddler Guides
+</h3>
+
+<p>The toddler years run on routine. Routines, learning and everyday life with a toddler, gathered in one place. <a href="toddler-guides">Browse toddler guides</a>.</p>
+
+</article>
+<article class="blog-card">
+
+<div class="blog-card-icon">
+🎁
+</div>
+
+<h3>
+Free Mom Resources
+</h3>
+
+<p>Free printables, smart tools and resources for mom life — no signup, no catch. <a href="free-mom-resources">See the free resources</a>.</p>
+
+</article>
+<article class="blog-card">
+
+<div class="blog-card-icon">
+✍️
+</div>
+
+<h3>
+The MomYouNeedThis Blog
+</h3>
+
+<p>Parenting tips, guides and real answers to the questions moms actually Google. <a href="blog">Read the blog</a>.</p>
+
+</article>
+<article class="blog-card">
+<div class="blog-card-icon">
+🎵
+</div>
+<h3>
+Nursery Rhymes
+</h3>
+<a href="nursery-rhymes">
+Nursery Rhymes →
+</a>
+</article>
+<article class="blog-card">
+<div class="blog-card-icon">
+✏️
+</div>
+<h3>
+Name Tracing Worksheets
+</h3>
+<a href="name-tracing-worksheets">
+Name Tracing Worksheets →
+</a>
+</article>
+<article class="blog-card">
+<div class="blog-card-icon">
+📚
+</div>
+<h3>
+Learning Activities
+</h3>
+<a href="learning-activities">
+Learning Activities →
+</a>
+</article>
+</div>
+</section>
+<section class="seo-section">
+<span class="section-kicker">FAQ</span>
+<h2>❓ Paid Leave &amp; Breastfeeding FAQ</h2>
+<div class="seo-faq">
+<div class="seo-faq-item">
+<h3>Did breastfeeding increase after paid family leave started?</h3>
+<p>Yes, in raw terms. The share of babies breastfed at 6 months rose in all 8 states that have an after window in the data, by an average of 3.1 percentage points (comparing the three birth years before with the first three after, where available). The 9th program state, Colorado (benefits from 2024), has no after window yet. California rose most, +7.0 points from its 2004 start.</p>
+</div>
+<div class="seo-faq-item">
+<h3>Did paid family leave cause breastfeeding to increase?</h3>
+<p>This data can't support that claim. Over the same before/after windows, states without paid leave rose by +3.4 points at 6 months — slightly more than the paid-leave states' +3.1. The paid-leave advantage averages to about zero, so the increases look like part of the nationwide rise in breastfeeding, not a measurable leave effect.</p>
+</div>
+<div class="seo-faq-item">
+<h3>Which state saw the biggest breastfeeding increase after paid leave?</h3>
+<p>California: breastfeeding at 6 months rose from 48.3% to 55.3% (+7.0 points) around its 2004 program start, beating the non-leave-state trend by +2.7 points. Connecticut posted the biggest 12-month gain, +10.0 points (35.7% to 45.7%) after its 2022 start.</p>
+</div>
+<div class="seo-faq-item">
+<h3>Which states have paid family leave, and when did benefits start?</h3>
+<p>Nine states had benefits payable by 2024: California (2004), New Jersey (2009), Rhode Island (2014), New York (2018), Washington (2020), Massachusetts (2021), Connecticut (2022), Oregon (2023) and Colorado (2024). This page uses benefit start years, not the years the laws were signed.</p>
+</div>
+<div class="seo-faq-item">
+<h3>Where does the breastfeeding data come from?</h3>
+<p>The CDC's National Immunization Survey breastfeeding rates, published by state and birth year (2000–2023) on data.cdc.gov. MomYouNeedThis joined those rates to each state's paid-leave benefit start year and published the joined table as an open dataset linked from this page.</p>
+</div>
+<div class="seo-faq-item">
+<h3>Can I embed this chart on my site?</h3>
+<p class="embed-faq-answer">Yes, here:</p>
+<div class="embed-offer embed-offer-faq">
+<details>
+<summary><span class="embed-offer-title" id="momyouneedthis-paid-leave-embed-title">Embed this chart</span></summary>
+<div class="embed-offer-panel">
+<p>Teachers, bloggers and family websites can add this chart to a page for free. Paste the code where you want it to appear; it adjusts to the available width and includes a small visible credit link.</p>
+<div class="embed-code-wrap">
+<label for="momyouneedthis-paid-leave-code">Embed code</label>
+<textarea class="embed-code" id="momyouneedthis-paid-leave-code" readonly spellcheck="false">&lt;figure style="margin:24px auto;max-width:640px;"&gt;
+&lt;svg viewBox="0 0 640 400" width="100%" role="img" aria-label="Bar chart: average rise in breastfeeding at 6 months — up 3.1 percentage points in states after paid family leave began, and up 3.4 points over the same years in states without paid leave" style="display:block;max-width:640px;margin:0 auto;"&gt;&lt;rect x="0" y="0" width="640" height="400" rx="18" fill="#FFF6EC"/&gt;&lt;text x="205" y="104" text-anchor="middle" font-family="Nunito, sans-serif" font-size="28" font-weight="900" fill="#2D1B2E"&gt;+3.1 pts&lt;/text&gt;&lt;rect x="140" y="116" width="130" height="204" rx="8" fill="#D05A82"/&gt;&lt;text x="435" y="84" text-anchor="middle" font-family="Nunito, sans-serif" font-size="28" font-weight="900" fill="#2D1B2E"&gt;+3.4 pts&lt;/text&gt;&lt;rect x="370" y="96" width="130" height="224" rx="8" fill="#E89AAA"/&gt;&lt;line x1="40" y1="320" x2="600" y2="320" stroke="#D05A82" stroke-width="3"/&gt;&lt;text x="205" y="352" text-anchor="middle" font-family="Nunito, sans-serif" font-size="19" font-weight="800" fill="#2D1B2E"&gt;Paid-leave states&lt;/text&gt;&lt;text x="435" y="352" text-anchor="middle" font-family="Nunito, sans-serif" font-size="19" font-weight="800" fill="#2D1B2E"&gt;No paid leave&lt;/text&gt;&lt;/svg&gt;
+&lt;figcaption style="margin-top:10px;font-family:Georgia,'Times New Roman',serif;font-size:14px;line-height:1.55;color:#5f5758;"&gt;Average change in breastfeeding at 6 months after paid-leave benefits began, vs the same years in states without paid leave — CDC National Immunization Survey. Source: &lt;a href="https://momyouneedthis.com/paid-leave-breastfeeding-statistics"&gt;Paid Leave and Breastfeeding Statistics — MomYouNeedThis&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;</textarea>
+<button class="embed-copy-button" type="button" data-copy-target="momyouneedthis-paid-leave-code" data-status-target="momyouneedthis-paid-leave-copy-status">Copy embed code</button>
+<p class="embed-copy-status" id="momyouneedthis-paid-leave-copy-status" role="status" aria-live="polite"></p>
+</div>
+</div>
+</details>
+</div>
+</div>
+</div>
+</section>
+</section>
+</main>
+<!-- =========================
+     FOOTER
+========================= -->
+<footer>
+    <div class="footer-logo">
+        <img width="300" height="300"
+            src="assets/logo.svg"
+            alt="MomYouNeedThis"
+        >
+    </div>
+<h3>
+    MomYouNeedThis
+</h3>
+<p>
+    Mom finds, smart tools, free resources, real answers
+    and a little chaos from the Mom Universe.
+</p>
+<div class="footer-links">
+    <a href="mom-favorites">
+        Mom Battles
+    </a>
+    <a href="mom-lab">
+        Mom Lab
+    </a>
+    <a href="free-mom-resources">
+        Free Resources
+    </a>
+    <a href="about">
+        About
+    </a>
+    <a href="privacy-policy">
+        Privacy Policy
+    </a>
+    <a href="terms">
+        Terms of Use
+    </a>
+    <a href="disclaimer">
+        Disclaimer
+    </a>
+    <a href="contact">
+        Contact
+    </a>
+</div>
+<div class="footer-bottom">
+    <p>
+        © 2026 MomYouNeedThis. All rights reserved.
+    </p>
+</div>
+</footer>
+</div>
+</body>
+</html>
