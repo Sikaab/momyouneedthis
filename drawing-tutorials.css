@@ -88,3 +88,6 @@
 /* Drawing tutorial step videos (added 2026-12-31) */
 .draw-video{display:block;width:100%;max-width:400px;height:auto;margin:0 auto;border:2px solid #f3d9e0;border-radius:20px;background:#fff}
 .video-scroll-note{text-align:center;color:#8a738a;font-size:.95rem;margin:12px 0 0}
+.video-h{background:none;box-shadow:none;color:#2D1B2E;text-align:center;font-size:1.4rem;padding:0;margin:0 0 14px}
+.video-play{background:#D05A82;color:#fff;border-radius:50%;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;font-size:9px;vertical-align:middle;margin-right:8px;transform:translateY(-2px)}
+.draw-video{box-shadow:0 8px 22px rgba(45,27,46,.13)}
