@@ -1,0 +1,205 @@
+state,age_band,child_years,deaths_2020_2023,fatality_rate_per_100k,law_exit_age,rule_summary,law_group
+Mississippi,0-4,706147,32,4.53,7,Booster ages 4 to 6 (until 7th birthday; exceptions at 57 in or 65 lb),early-exit (belt legal before 8)
+Alabama,0-4,1177646,36,3.06,6,Booster until 6th birthday,early-exit (belt legal before 8)
+New Mexico,0-4,447620,13,2.9,7,Restraint until 7th birthday (booster for ages 5 and 6),early-exit (belt legal before 8)
+South Carolina,0-4,1152346,33,2.86,8,Booster until age 8 or 57 in,covers through 8+
+Tennessee,0-4,1640080,42,2.56,9,Booster through age 8 if under 4 ft 9 in (size-based; grouped with 8+),covers through 8+
+Oklahoma,0-4,987698,24,2.43,8,Restraint until 8th birthday (or taller than 4 ft 9 in),covers through 8+
+Louisiana,0-4,1148149,27,2.35,9,Restraint/booster until 9th birthday or until outgrown,covers through 8+
+Arkansas,0-4,729076,17,2.33,6,Restraint until 6th birthday (or 60 lb),early-exit (belt legal before 8)
+Georgia,0-4,2554464,57,2.23,8,Restraint until 8th birthday (or taller than 57 in),covers through 8+
+Texas,0-4,7690647,164,2.13,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Indiana,0-4,1641573,31,1.89,8,Restraint until 8th birthday,covers through 8+
+Kentucky,0-4,1067825,20,1.87,8,Car seat at 40 in or less; booster through age 7 for kids 40-57 in (size-based; grouped with 8+),covers through 8+
+Florida,0-4,4457186,83,1.86,6,Child restraint until 6th birthday,early-exit (belt legal before 8)
+Nevada,0-4,703603,13,1.85,6,Restraint until 6th birthday (or 57 in),early-exit (belt legal before 8)
+Vermont,0-4,112658,2,1.78,8,Restraint until 8th birthday,covers through 8+
+Montana,0-4,234486,4,1.71,8,Restraint until 8th birthday,covers through 8+
+Missouri,0-4,1434351,24,1.67,8,Restraint until 8th birthday (or 80 lb or 4 ft 9 in),covers through 8+
+Alaska,0-4,189818,3,1.58,8,Booster from age 4 until 57 in or 65 lb; IIHS lists belt allowed from age 8,covers through 8+
+North Carolina,0-4,2402127,38,1.58,8,Restraint until 8th birthday or 80 lb,covers through 8+
+Arizona,0-4,1590419,25,1.57,8,Car seat or booster until 8th birthday (or taller than 57 in),covers through 8+
+Wyoming,0-4,127669,2,1.57,9,Restraint until 9th birthday,covers through 8+
+Wisconsin,0-4,1272261,19,1.49,8,Restraint/booster until 8th birthday (or 80 lb and 57 in),covers through 8+
+North Dakota,0-4,204196,3,1.47,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Delaware,0-4,217557,3,1.38,8,Booster from age 4 until the child outgrows it per manufacturer limits (size-based; grouped with 8+),covers through 8+
+Idaho,0-4,454698,6,1.32,7,Restraint until 7th birthday,early-exit (belt legal before 8)
+Illinois,0-4,2790718,36,1.29,8,Restraint until 8th birthday,covers through 8+
+Minnesota,0-4,1346268,17,1.26,9,Booster through age 8 (until 9th birthday),covers through 8+
+Michigan,0-4,2179961,27,1.24,8,Restraint/booster until 8th birthday (or 4 ft 9 in),covers through 8+
+Ohio,0-4,2687089,32,1.19,8,Restraint until 8th birthday (or 57 in),covers through 8+
+West Virginia,0-4,355408,4,1.13,8,Restraint until 8th birthday (or 4 ft 9 in),covers through 8+
+Kansas,0-4,714243,8,1.12,8,Restraint/booster until 8th birthday (or 80 lb or 57 in),covers through 8+
+Iowa,0-4,756040,8,1.06,6,Restraint or booster until 6th birthday,early-exit (belt legal before 8)
+Colorado,0-4,1254831,13,1.04,9,Car seat or booster until 9th birthday,covers through 8+
+Oregon,0-4,841547,8,0.95,8,Restraint until 8th birthday (or taller than 4 ft 9 in),covers through 8+
+Utah,0-4,946659,9,0.95,8,Restraint until 8th birthday (or 57 in),covers through 8+
+South Dakota,0-4,234620,2,0.85,5,Restraint until 5th birthday (or 40 lb),early-exit (belt legal before 8)
+Nebraska,0-4,505107,4,0.79,8,Restraint until 8th birthday,covers through 8+
+California,0-4,8727427,67,0.77,8,Car seat or booster until 8th birthday (or 57 in),covers through 8+
+Maryland,0-4,1428448,11,0.77,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Pennsylvania,0-4,2723204,21,0.77,8,Booster until 8th birthday,covers through 8+
+Virginia,0-4,1975710,12,0.61,8,Restraint until 8th birthday,covers through 8+
+Connecticut,0-4,722378,4,0.55,8,Restraint/booster until 8th birthday and 60 lb,covers through 8+
+New Jersey,0-4,2097287,10,0.48,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Washington,0-4,1735313,8,0.46,10,Booster from age 4 until 4 ft 9 in tall (size-based; most children reach 57 in around age 10-11; grouped with 8+),covers through 8+
+New York,0-4,4349656,19,0.44,8,Restraint until 8th birthday,covers through 8+
+Massachusetts,0-4,1393663,3,0.22,8,Restraint until 8th birthday (or 57 in),covers through 8+
+District of Columbia,0-4,161194,0,0.0,8,Car seat or booster until 8th birthday,covers through 8+
+Hawaii,0-4,323816,0,0.0,7,Restraint/booster through age 6; ages 7-9 must use one if under 4 ft 9 in (covers 5-7 band conditionally at 7),early-exit (belt legal before 8)
+Maine,0-4,250319,0,0.0,8,Restraint until 8th birthday (or 80 lb or 57 in),covers through 8+
+New Hampshire,0-4,251964,0,0.0,7,Restraint until 7th birthday (or 57 in),early-exit (belt legal before 8)
+Rhode Island,0-4,213915,0,0.0,8,Restraint until 8th birthday (or 57 in or 80 lb),covers through 8+
+Mississippi,5-7,441467,17,3.85,7,Booster ages 4 to 6 (until 7th birthday; exceptions at 57 in or 65 lb),early-exit (belt legal before 8)
+Delaware,5-7,137903,5,3.63,8,Booster from age 4 until the child outgrows it per manufacturer limits (size-based; grouped with 8+),covers through 8+
+Arkansas,5-7,465519,15,3.22,6,Restraint until 6th birthday (or 60 lb),early-exit (belt legal before 8)
+Oklahoma,5-7,643473,20,3.11,8,Restraint until 8th birthday (or taller than 4 ft 9 in),covers through 8+
+New Mexico,5-7,299695,9,3.0,7,Restraint until 7th birthday (booster for ages 5 and 6),early-exit (belt legal before 8)
+Vermont,5-7,75925,2,2.63,8,Restraint until 8th birthday,covers through 8+
+Kansas,5-7,461907,12,2.6,8,Restraint/booster until 8th birthday (or 80 lb or 57 in),covers through 8+
+Montana,5-7,157557,4,2.54,8,Restraint until 8th birthday,covers through 8+
+South Carolina,5-7,735964,18,2.45,8,Booster until age 8 or 57 in,covers through 8+
+Alabama,5-7,743113,18,2.42,6,Booster until 6th birthday,early-exit (belt legal before 8)
+Louisiana,5-7,727889,17,2.34,9,Restraint/booster until 9th birthday or until outgrown,covers through 8+
+North Dakota,5-7,128923,3,2.33,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Arizona,5-7,1045139,24,2.3,8,Car seat or booster until 8th birthday (or taller than 57 in),covers through 8+
+North Carolina,5-7,1512107,33,2.18,8,Restraint until 8th birthday or 80 lb,covers through 8+
+Maine,5-7,162745,3,1.84,8,Restraint until 8th birthday (or 80 lb or 57 in),covers through 8+
+New Hampshire,5-7,162816,3,1.84,7,Restraint until 7th birthday (or 57 in),early-exit (belt legal before 8)
+Georgia,5-7,1649841,29,1.76,8,Restraint until 8th birthday (or taller than 57 in),covers through 8+
+West Virginia,5-7,232276,4,1.72,8,Restraint until 8th birthday (or 4 ft 9 in),covers through 8+
+Texas,5-7,5001582,85,1.7,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Florida,5-7,2848198,48,1.69,6,Child restraint until 6th birthday,early-exit (belt legal before 8)
+Alaska,5-7,121111,2,1.65,8,Booster from age 4 until 57 in or 65 lb; IIHS lists belt allowed from age 8,covers through 8+
+Nevada,5-7,458289,7,1.53,6,Restraint until 6th birthday (or 57 in),early-exit (belt legal before 8)
+Indiana,5-7,1051124,15,1.43,8,Restraint until 8th birthday,covers through 8+
+Missouri,5-7,910955,13,1.43,8,Restraint until 8th birthday (or 80 lb or 4 ft 9 in),covers through 8+
+Idaho,5-7,304377,4,1.31,7,Restraint until 7th birthday,early-exit (belt legal before 8)
+Utah,5-7,616330,8,1.3,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Nebraska,5-7,324609,4,1.23,8,Restraint until 8th birthday,covers through 8+
+Tennessee,5-7,1025130,12,1.17,9,Booster through age 8 if under 4 ft 9 in (size-based; grouped with 8+),covers through 8+
+Wyoming,5-7,86239,1,1.16,9,Restraint until 9th birthday,covers through 8+
+Michigan,5-7,1409511,16,1.14,8,Restraint/booster until 8th birthday (or 4 ft 9 in),covers through 8+
+Colorado,5-7,804181,9,1.12,9,Car seat or booster until 9th birthday,covers through 8+
+Oregon,5-7,562091,6,1.07,8,Restraint until 8th birthday (or taller than 4 ft 9 in),covers through 8+
+California,5-7,5717639,56,0.98,8,Car seat or booster until 8th birthday (or 57 in),covers through 8+
+Illinois,5-7,1825003,16,0.88,8,Restraint until 8th birthday,covers through 8+
+Ohio,5-7,1720689,14,0.81,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Virginia,5-7,1252983,10,0.8,8,Restraint until 8th birthday,covers through 8+
+Washington,5-7,1125033,9,0.8,10,Booster from age 4 until 4 ft 9 in tall (size-based; most children reach 57 in around age 10-11; grouped with 8+),covers through 8+
+Kentucky,5-7,675169,5,0.74,8,Car seat at 40 in or less; booster through age 7 for kids 40-57 in (size-based; grouped with 8+),covers through 8+
+Wisconsin,5-7,824757,6,0.73,8,Restraint/booster until 8th birthday (or 80 lb and 57 in),covers through 8+
+New Jersey,5-7,1324653,7,0.53,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Pennsylvania,5-7,1748948,9,0.51,8,Booster until 8th birthday,covers through 8+
+Iowa,5-7,486554,2,0.41,6,Restraint or booster until 6th birthday,early-exit (belt legal before 8)
+Minnesota,5-7,875344,3,0.34,9,Booster through age 8 (until 9th birthday),covers through 8+
+New York,5-7,2709406,8,0.3,8,Restraint until 8th birthday,covers through 8+
+Maryland,5-7,907277,2,0.22,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Connecticut,5-7,465067,0,0.0,8,Restraint/booster until 8th birthday and 60 lb,covers through 8+
+District of Columbia,5-7,92280,0,0.0,8,Car seat or booster until 8th birthday,covers through 8+
+Hawaii,5-7,207485,0,0.0,7,Restraint/booster through age 6; ages 7-9 must use one if under 4 ft 9 in (covers 5-7 band conditionally at 7),early-exit (belt legal before 8)
+Massachusetts,5-7,880582,0,0.0,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Rhode Island,5-7,136224,0,0.0,8,Restraint until 8th birthday (or 57 in or 80 lb),covers through 8+
+South Dakota,5-7,148150,0,0.0,5,Restraint until 5th birthday (or 40 lb),early-exit (belt legal before 8)
+Mississippi,8,148575,6,4.04,7,Booster ages 4 to 6 (until 7th birthday; exceptions at 57 in or 65 lb),early-exit (belt legal before 8)
+Montana,8,53303,2,3.75,8,Restraint until 8th birthday,covers through 8+
+Alabama,8,247781,9,3.63,6,Booster until 6th birthday,early-exit (belt legal before 8)
+Wyoming,8,29329,1,3.41,9,Restraint until 9th birthday,covers through 8+
+North Dakota,8,42091,1,2.38,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Georgia,8,558680,12,2.15,8,Restraint until 8th birthday (or taller than 57 in),covers through 8+
+Texas,8,1679386,34,2.02,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Nevada,8,154257,3,1.94,6,Restraint until 6th birthday (or 57 in),early-exit (belt legal before 8)
+New Hampshire,8,55700,1,1.8,7,Restraint until 7th birthday (or 57 in),early-exit (belt legal before 8)
+Kentucky,8,226320,4,1.77,8,Car seat at 40 in or less; booster through age 7 for kids 40-57 in (size-based; grouped with 8+),covers through 8+
+Virginia,8,418834,7,1.67,8,Restraint until 8th birthday,covers through 8+
+Tennessee,8,342909,5,1.46,9,Booster through age 8 if under 4 ft 9 in (size-based; grouped with 8+),covers through 8+
+Wisconsin,8,278255,4,1.44,8,Restraint/booster until 8th birthday (or 80 lb and 57 in),covers through 8+
+Arizona,8,355608,5,1.41,8,Car seat or booster until 8th birthday (or taller than 57 in),covers through 8+
+California,8,1939098,27,1.39,8,Car seat or booster until 8th birthday (or 57 in),covers through 8+
+North Carolina,8,508607,7,1.38,8,Restraint until 8th birthday or 80 lb,covers through 8+
+Oklahoma,8,217444,3,1.38,8,Restraint until 8th birthday (or taller than 4 ft 9 in),covers through 8+
+Illinois,8,612668,8,1.31,8,Restraint until 8th birthday,covers through 8+
+Missouri,8,305599,4,1.31,8,Restraint until 8th birthday (or 80 lb or 4 ft 9 in),covers through 8+
+Arkansas,8,155616,2,1.29,6,Restraint until 6th birthday (or 60 lb),early-exit (belt legal before 8)
+Kansas,8,156518,2,1.28,8,Restraint/booster until 8th birthday (or 80 lb or 57 in),covers through 8+
+Louisiana,8,241039,3,1.24,9,Restraint/booster until 9th birthday or until outgrown,covers through 8+
+South Carolina,8,248512,3,1.21,8,Booster until age 8 or 57 in,covers through 8+
+Florida,8,956634,11,1.15,6,Child restraint until 6th birthday,early-exit (belt legal before 8)
+Colorado,8,272335,3,1.1,9,Car seat or booster until 9th birthday,covers through 8+
+Idaho,8,103443,1,0.97,7,Restraint until 7th birthday,early-exit (belt legal before 8)
+New Mexico,8,103281,1,0.97,7,Restraint until 7th birthday (booster for ages 5 and 6),early-exit (belt legal before 8)
+Nebraska,8,108111,1,0.92,8,Restraint until 8th birthday,covers through 8+
+Indiana,8,353535,3,0.85,8,Restraint until 8th birthday,covers through 8+
+Michigan,8,474254,4,0.84,8,Restraint/booster until 8th birthday (or 4 ft 9 in),covers through 8+
+Washington,8,376878,3,0.8,10,Booster from age 4 until 4 ft 9 in tall (size-based; most children reach 57 in around age 10-11; grouped with 8+),covers through 8+
+Maryland,8,304064,2,0.66,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Iowa,8,162736,1,0.61,6,Restraint or booster until 6th birthday,early-exit (belt legal before 8)
+Oregon,8,191687,1,0.52,8,Restraint until 8th birthday (or taller than 4 ft 9 in),covers through 8+
+Pennsylvania,8,590927,3,0.51,8,Booster until 8th birthday,covers through 8+
+New Jersey,8,444899,2,0.45,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Ohio,8,577543,2,0.35,8,Restraint until 8th birthday (or 57 in),covers through 8+
+New York,8,905479,3,0.33,8,Restraint until 8th birthday,covers through 8+
+Alaska,8,40936,0,0.0,8,Booster from age 4 until 57 in or 65 lb; IIHS lists belt allowed from age 8,covers through 8+
+Connecticut,8,158148,0,0.0,8,Restraint/booster until 8th birthday and 60 lb,covers through 8+
+Delaware,8,46562,0,0.0,8,Booster from age 4 until the child outgrows it per manufacturer limits (size-based; grouped with 8+),covers through 8+
+District of Columbia,8,29524,0,0.0,8,Car seat or booster until 8th birthday,covers through 8+
+Hawaii,8,69939,0,0.0,7,Restraint/booster through age 6; ages 7-9 must use one if under 4 ft 9 in (covers 5-7 band conditionally at 7),early-exit (belt legal before 8)
+Maine,8,55153,0,0.0,8,Restraint until 8th birthday (or 80 lb or 57 in),covers through 8+
+Massachusetts,8,297885,0,0.0,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Minnesota,8,293903,0,0.0,9,Booster through age 8 (until 9th birthday),covers through 8+
+Rhode Island,8,45275,0,0.0,8,Restraint until 8th birthday (or 57 in or 80 lb),covers through 8+
+South Dakota,8,49247,0,0.0,5,Restraint until 5th birthday (or 40 lb),early-exit (belt legal before 8)
+Utah,8,209496,0,0.0,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Vermont,8,25960,0,0.0,8,Restraint until 8th birthday,covers through 8+
+West Virginia,8,80106,0,0.0,8,Restraint until 8th birthday (or 4 ft 9 in),covers through 8+
+Wyoming,9-12,122112,5,4.09,9,Restraint until 9th birthday,covers through 8+
+Montana,9-12,215761,8,3.71,8,Restraint until 8th birthday,covers through 8+
+Louisiana,9-12,967747,32,3.31,9,Restraint/booster until 9th birthday or until outgrown,covers through 8+
+Kansas,9-12,644142,20,3.1,8,Restraint/booster until 8th birthday (or 80 lb or 57 in),covers through 8+
+Arkansas,9-12,635472,18,2.83,6,Restraint until 6th birthday (or 60 lb),early-exit (belt legal before 8)
+New Mexico,9-12,431729,11,2.55,7,Restraint until 7th birthday (booster for ages 5 and 6),early-exit (belt legal before 8)
+South Dakota,9-12,198742,5,2.52,5,Restraint until 5th birthday (or 40 lb),early-exit (belt legal before 8)
+Oklahoma,9-12,880893,22,2.5,8,Restraint until 8th birthday (or taller than 4 ft 9 in),covers through 8+
+North Dakota,9-12,164517,4,2.43,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Kentucky,9-12,914880,21,2.3,8,Car seat at 40 in or less; booster through age 7 for kids 40-57 in (size-based; grouped with 8+),covers through 8+
+Arizona,9-12,1451414,32,2.2,8,Car seat or booster until 8th birthday (or taller than 57 in),covers through 8+
+Missouri,9-12,1245733,27,2.17,8,Restraint until 8th birthday (or 80 lb or 4 ft 9 in),covers through 8+
+Iowa,9-12,661023,13,1.97,6,Restraint or booster until 6th birthday,early-exit (belt legal before 8)
+Mississippi,9-12,618741,12,1.94,7,Booster ages 4 to 6 (until 7th birthday; exceptions at 57 in or 65 lb),early-exit (belt legal before 8)
+South Carolina,9-12,1027545,19,1.85,8,Booster until age 8 or 57 in,covers through 8+
+Alabama,9-12,1013429,18,1.78,6,Booster until 6th birthday,early-exit (belt legal before 8)
+Idaho,9-12,427723,7,1.64,7,Restraint until 7th birthday,early-exit (belt legal before 8)
+Texas,9-12,6809813,108,1.59,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Colorado,9-12,1124459,17,1.51,9,Car seat or booster until 9th birthday,covers through 8+
+Florida,9-12,3894719,57,1.46,6,Child restraint until 6th birthday,early-exit (belt legal before 8)
+North Carolina,9-12,2093323,30,1.43,8,Restraint until 8th birthday or 80 lb,covers through 8+
+Maine,9-12,227269,3,1.32,8,Restraint until 8th birthday (or 80 lb or 57 in),covers through 8+
+Utah,9-12,863889,11,1.27,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Georgia,9-12,2310763,29,1.25,8,Restraint until 8th birthday (or taller than 57 in),covers through 8+
+West Virginia,9-12,327318,4,1.22,8,Restraint until 8th birthday (or 4 ft 9 in),covers through 8+
+Nebraska,9-12,435920,5,1.15,8,Restraint until 8th birthday,covers through 8+
+Oregon,9-12,787078,9,1.14,8,Restraint until 8th birthday (or taller than 4 ft 9 in),covers through 8+
+Nevada,9-12,633009,7,1.11,6,Restraint until 6th birthday (or 57 in),early-exit (belt legal before 8)
+California,9-12,7920331,85,1.07,8,Car seat or booster until 8th birthday (or 57 in),covers through 8+
+Wisconsin,9-12,1152359,12,1.04,8,Restraint/booster until 8th birthday (or 80 lb and 57 in),covers through 8+
+Pennsylvania,9-12,2412378,23,0.95,8,Booster until 8th birthday,covers through 8+
+District of Columbia,9-12,108096,1,0.93,8,Car seat or booster until 8th birthday,covers through 8+
+Vermont,9-12,107117,1,0.93,8,Restraint until 8th birthday,covers through 8+
+Ohio,9-12,2338745,21,0.9,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Virginia,9-12,1703047,15,0.88,8,Restraint until 8th birthday,covers through 8+
+Tennessee,9-12,1395359,12,0.86,9,Booster through age 8 if under 4 ft 9 in (size-based; grouped with 8+),covers through 8+
+Indiana,9-12,1438696,11,0.76,8,Restraint until 8th birthday,covers through 8+
+Washington,9-12,1522867,11,0.72,10,Booster from age 4 until 4 ft 9 in tall (size-based; most children reach 57 in around age 10-11; grouped with 8+),covers through 8+
+Michigan,9-12,1934167,13,0.67,8,Restraint/booster until 8th birthday (or 4 ft 9 in),covers through 8+
+Alaska,9-12,162996,1,0.61,8,Booster from age 4 until 57 in or 65 lb; IIHS lists belt allowed from age 8,covers through 8+
+New York,9-12,3649483,22,0.6,8,Restraint until 8th birthday,covers through 8+
+Minnesota,9-12,1191270,7,0.59,9,Booster through age 8 (until 9th birthday),covers through 8+
+Illinois,9-12,2523867,14,0.55,8,Restraint until 8th birthday,covers through 8+
+Delaware,9-12,191531,1,0.52,8,Booster from age 4 until the child outgrows it per manufacturer limits (size-based; grouped with 8+),covers through 8+
+New Hampshire,9-12,232645,1,0.43,7,Restraint until 7th birthday (or 57 in),early-exit (belt legal before 8)
+Hawaii,9-12,273532,1,0.37,7,Restraint/booster through age 6; ages 7-9 must use one if under 4 ft 9 in (covers 5-7 band conditionally at 7),early-exit (belt legal before 8)
+New Jersey,9-12,1827978,6,0.33,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Maryland,9-12,1241950,4,0.32,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Connecticut,9-12,661213,1,0.15,8,Restraint/booster until 8th birthday and 60 lb,covers through 8+
+Massachusetts,9-12,1225084,1,0.08,8,Restraint until 8th birthday (or 57 in),covers through 8+
+Rhode Island,9-12,184145,0,0.0,8,Restraint until 8th birthday (or 57 in or 80 lb),covers through 8+
