@@ -84,3 +84,6 @@
 .gallery-item img{width:100%;height:140px;object-fit:contain;background:#fff;display:block}
 .gallery-item .gallery-label{display:block;padding:10px 8px;text-align:center;color:#c03d5b;font-size:14px;font-weight:900;line-height:1.3}
 @media(max-width:700px){.gallery-grid{grid-template-columns:repeat(2,1fr)}.gallery-item img{height:120px}}
+
+/* Drawing tutorial step videos (added 2026-12-31) */
+.draw-video{display:block;width:100%;max-width:400px;height:auto;margin:0 auto;border:2px solid #f3d9e0;border-radius:20px;background:#fff}
